@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.8.0 R and Java Integration] - 2026-11-30
 
 ### Added
 - `write_r_datafile()` and `datafile_to_r_code()` in `causaliq_core.r` - hand
@@ -24,6 +24,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   with an offset and second precision) and `elapsed` (seconds) instead of
   `started_at`, `finished_at` and `duration_seconds`. Obsolete provenance
   keys are not carried forward when metadata is normalised.
+- revised ActionPatterns: PRODUCE, MAP and AGGRGATE
 - Internal restructuring so that every module and method meets the CausalIQ
   code policy: long methods were split into private helpers, and larger
   modules were decomposed into sub-modules that re-export the original names.

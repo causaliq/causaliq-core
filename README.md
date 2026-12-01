@@ -37,7 +37,7 @@ Currently implemented:
 - **Release v0.5.0 - Aggregation Workflows**: PDG (Probabilistic Dependency Graph) for uncertainty over graph structures, GraphML I/O for PDG, filter expression evaluation, and metadata-driven weight computation
 - **Release v0.6.0 - Optimal DAG**: Greedy optimal DAG extraction from PDG, ActionPattern enum for workflow execution patterns, and template method pattern for action providers
 - **Release v0.7.0 - Randomised Filters**: `random()` function support in filter expressions for random sampling of cache entries
-- **Release v0.8.0 - R Language Integration**: Subprocess-based Rscript session management, data conversion utilities, and bnlearn graph utilities (CPDAG conversion, structural comparison, BN import) — see [R Integration](#r-integration) below for prerequisites
+- **Release v0.8.0 - R and Java Integration**: Subprocess-based Rscript session management, data conversion utilities, and bnlearn graph utilities (CPDAG conversion, structural comparison, BN import) — see [R Integration](#r-integration) below for prerequisites
 
 Upcoming releases:
 
