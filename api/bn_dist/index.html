@@ -19,7 +19,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -27,10 +27,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -4570,15 +4570,15 @@
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="c1"># Create discrete distribution (CPT)</span>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="n">weather_dist</span> <span class="o">=</span> <span class="n">CPT</span><span class="p">(</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n">values</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;Sunny&#39;</span><span class="p">,</span> <span class="s1">&#39;Rainy&#39;</span><span class="p">],</span> 
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n">values</span><span class="o">=</span><span class="p">[</span><span class="s1">'Sunny'</span><span class="p">,</span> <span class="s1">'Rainy'</span><span class="p">],</span> 
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="n">table</span><span class="o">=</span><span class="p">[</span><span class="mf">0.7</span><span class="p">,</span> <span class="mf">0.3</span><span class="p">]</span>  <span class="c1"># P(Weather=Sunny)=0.7, P(Weather=Rainy)=0.3</span>
 </span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="p">)</span>
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>
 </span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="c1"># Create conditional discrete distribution</span>
 </span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="n">sprinkler_dist</span> <span class="o">=</span> <span class="n">CPT</span><span class="p">(</span>
-</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>    <span class="n">values</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;On&#39;</span><span class="p">,</span> <span class="s1">&#39;Off&#39;</span><span class="p">],</span>
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>    <span class="n">values</span><span class="o">=</span><span class="p">[</span><span class="s1">'On'</span><span class="p">,</span> <span class="s1">'Off'</span><span class="p">],</span>
 </span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>    <span class="n">table</span><span class="o">=</span><span class="p">[</span><span class="mf">0.1</span><span class="p">,</span> <span class="mf">0.9</span><span class="p">,</span> <span class="mf">0.8</span><span class="p">,</span> <span class="mf">0.2</span><span class="p">],</span>  <span class="c1"># Depends on Weather</span>
-</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>    <span class="n">parents</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;Weather&#39;</span><span class="p">]</span>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>    <span class="n">parents</span><span class="o">=</span><span class="p">[</span><span class="s1">'Weather'</span><span class="p">]</span>
 </span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a><span class="p">)</span>
 </span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>
 </span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a><span class="c1"># Create continuous distribution</span>
@@ -4689,7 +4689,7 @@ Linear Gaussian distributions and Conditional Probability Tables.</p>
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -4712,6 +4712,29 @@ Linear Gaussian distributions and Conditional Probability Tables.</p>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
+
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            CND (causaliq_core.bn.dist.CND)" href="#causaliq_core.bn.dist.CND" id="mermaid-link-causaliq_core.bn.dist.CND"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_core.bn.dist.CND">
+              flowchart TD
+              causaliq_core.bn.dist.CND[CND]
+
+              
+
+              click causaliq_core.bn.dist.CND href "" "causaliq_core.bn.dist.CND"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_core.bn.dist.CND');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
 
 
         <p>Conditional Node Distribution for a node conditional on parental values.</p>
@@ -4740,6 +4763,162 @@ for example, CPT (multinomial), LinearGaussian etc.</p>
     </ul>
 
           
+
+
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Used by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Bayesian Networks</span>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn/#bayesian-networks-module">Bayesian Networks Module</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn/#module-structure">Module Structure</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn/#causaliq_core.bn">bn</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn/#causaliq_core.bn.CPT">CPT</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../bn/#causaliq_core.bn.CPT.validate_cnds">validate_cnds</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>Distributions</span>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn_dist_cnd/#cnd-conditional-node-distribution-base-class">CND (Conditional Node Distribution) Base Class</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn_dist_cnd/#api-reference">API Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn_dist_cnd/#causaliq_core.bn.dist.cnd">cnd</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn_dist_cnd/#causaliq_core.bn.dist.cnd.CND">CND</a>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../bn_dist_cnd/#causaliq_core.bn.dist.cnd.CND.__eq__">__eq__</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../bn_dist_cnd/#causaliq_core.bn.dist.cnd.CND.validate_cnds">validate_cnds</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn_dist_cpt/#cpt-conditional-probability-table">CPT (Conditional Probability Table)</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn_dist_cpt/#api-reference">API Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn_dist_cpt/#causaliq_core.bn.dist.cpt">cpt</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn_dist_cpt/#causaliq_core.bn.dist.cpt.CPT">CPT</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../bn_dist_cpt/#causaliq_core.bn.dist.cpt.CPT.validate_cnds">validate_cnds</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="#distribution-classes">Distribution Classes</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#api-reference">API Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.bn.dist">dist</a>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.bn.dist.CND">CND</a>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_core.bn.dist.CND.__eq__">__eq__</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_core.bn.dist.CND.validate_cnds">validate_cnds</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.bn.dist.CPT">CPT</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_core.bn.dist.CPT.validate_cnds">validate_cnds</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+  </div>
+
 
 
 
@@ -4869,7 +5048,7 @@ for example, CPT (multinomial), LinearGaussian etc.</p>
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -4968,7 +5147,7 @@ probability rounding errors.</p>
   </span>
 
 <a href="#causaliq_core.bn.dist.CND.cdist" class="headerlink" title="Permanent link">&para;</a></h5>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">cdist</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="parental_values (causaliq_core.bn.dist.CND.cdist(parental_values))" href="#causaliq_core.bn.dist.CND.cdist(parental_values)">parental_values</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">cdist</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="parental_values (causaliq_core.bn.dist.CND.cdist(parental_values))" href="#causaliq_core.bn.dist.CND.cdist(parental_values)">parental_values</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Any">Any</span></span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -5030,8 +5209,8 @@ required for non-orphans.</p>
 
 <a href="#causaliq_core.bn.dist.CND.fit" class="headerlink" title="Permanent link">&para;</a></h5>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">fit</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="node (causaliq_core.bn.dist.CND.fit(node))" href="#causaliq_core.bn.dist.CND.fit(node)">node</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="parents (causaliq_core.bn.dist.CND.fit(parents))" href="#causaliq_core.bn.dist.CND.fit(parents)">parents</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="o">...</span><span class="p">]],</span> <span class="n"><a class="autorefs autorefs-internal" title="data (causaliq_core.bn.dist.CND.fit(data))" href="#causaliq_core.bn.dist.CND.fit(data)">data</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="autocomplete (causaliq_core.bn.dist.CND.fit(autocomplete))" href="#causaliq_core.bn.dist.CND.fit(autocomplete)">autocomplete</a></span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="type">type</span></span><span class="p">,</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]],</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="int">int</span></span><span class="p">]]</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="node (causaliq_core.bn.dist.CND.fit(node))" href="#causaliq_core.bn.dist.CND.fit(node)">node</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="parents (causaliq_core.bn.dist.CND.fit(parents))" href="#causaliq_core.bn.dist.CND.fit(parents)">parents</a></span><span class="p">:</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="data (causaliq_core.bn.dist.CND.fit(data))" href="#causaliq_core.bn.dist.CND.fit(data)">data</a></span><span class="p">:</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="autocomplete (causaliq_core.bn.dist.CND.fit(autocomplete))" href="#causaliq_core.bn.dist.CND.fit(autocomplete)">autocomplete</a></span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="type">type</span></span><span class="p">,</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]],</span> <span class="n"><span title="int">int</span></span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -5059,7 +5238,7 @@ required for non-orphans.</p>
         </li>
         <li class="doc-section-item field-body">
 <h6 id="causaliq_core.bn.dist.CND.fit(data)" class="doc doc-heading doc-heading-parameter">              <b><code>data</code></b>
-<a href="#causaliq_core.bn.dist.CND.fit(data)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="Data">Data</span></code>)
+<a href="#causaliq_core.bn.dist.CND.fit(data)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code>Data</code>)
           –
           <div class="doc-md-description">
             <p>Data to fit CND to.</p>
@@ -5081,7 +5260,7 @@ required for non-orphans.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-<b><code>tuple</code></b> (              <code><span title="typing.Tuple">Tuple</span>[<span title="typing.Tuple">Tuple</span>[<span title="type">type</span>, <span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]], <span title="typing.Optional">Optional</span>[<span title="int">int</span>]]</code>
+<b><code>tuple</code></b> (              <code><span title="tuple">tuple</span>[<span title="tuple">tuple</span>[<span title="type">type</span>, <span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]], <span title="int">int</span> | None]</code>
 )          –
           <div class="doc-md-description">
             <p>(cnd_spec, estimated_pmfs) where
@@ -5109,7 +5288,7 @@ estimated_pmfs int/None - only for CPTs.</p>
   </span>
 
 <a href="#causaliq_core.bn.dist.CND.parents" class="headerlink" title="Permanent link">&para;</a></h5>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">parents</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">parents</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -5120,7 +5299,7 @@ estimated_pmfs int/None - only for CPTs.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-<b><code>list</code></b> (              <code><span title="typing.List">List</span>[<span title="str">str</span>]</code>
+<b><code>list</code></b> (              <code><span title="list">list</span>[<span title="str">str</span>]</code>
 )          –
           <div class="doc-md-description">
             <p>Parent node names in alphabetical order.</p>
@@ -5146,7 +5325,7 @@ estimated_pmfs int/None - only for CPTs.</p>
   </span>
 
 <a href="#causaliq_core.bn.dist.CND.random_value" class="headerlink" title="Permanent link">&para;</a></h5>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">random_value</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="pvs (causaliq_core.bn.dist.CND.random_value(pvs))" href="#causaliq_core.bn.dist.CND.random_value(pvs)">pvs</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Union">Union</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">random_value</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="pvs (causaliq_core.bn.dist.CND.random_value(pvs))" href="#causaliq_core.bn.dist.CND.random_value(pvs)">pvs</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Union">Union</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -5196,7 +5375,7 @@ estimated_pmfs int/None - only for CPTs.</p>
   </span>
 
 <a href="#causaliq_core.bn.dist.CND.to_spec" class="headerlink" title="Permanent link">&para;</a></h5>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">to_spec</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="name_map (causaliq_core.bn.dist.CND.to_spec(name_map))" href="#causaliq_core.bn.dist.CND.to_spec(name_map)">name_map</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">to_spec</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="name_map (causaliq_core.bn.dist.CND.to_spec(name_map))" href="#causaliq_core.bn.dist.CND.to_spec(name_map)">name_map</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -5221,7 +5400,7 @@ renaming nodes according to a name map.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-<b><code>dict</code></b> (              <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>
+<b><code>dict</code></b> (              <code><span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>
 )          –
           <div class="doc-md-description">
             <p>CND specification with renamed nodes.</p>
@@ -5248,7 +5427,7 @@ renaming nodes according to a name map.</p>
 
 <a href="#causaliq_core.bn.dist.CND.validate_cnds" class="headerlink" title="Permanent link">&para;</a></h5>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">validate_cnds</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="nodes (causaliq_core.bn.dist.CND.validate_cnds(nodes))" href="#causaliq_core.bn.dist.CND.validate_cnds(nodes)">nodes</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="cnds (causaliq_core.bn.dist.CND.validate_cnds(cnds))" href="#causaliq_core.bn.dist.CND.validate_cnds(cnds)">cnds</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="            CND (causaliq_core.bn.dist.cnd.CND)" href="../bn_dist_cnd/#causaliq_core.bn.dist.cnd.CND">CND</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="parents (causaliq_core.bn.dist.CND.validate_cnds(parents))" href="#causaliq_core.bn.dist.CND.validate_cnds(parents)">parents</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="nodes (causaliq_core.bn.dist.CND.validate_cnds(nodes))" href="#causaliq_core.bn.dist.CND.validate_cnds(nodes)">nodes</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="cnds (causaliq_core.bn.dist.CND.validate_cnds(cnds))" href="#causaliq_core.bn.dist.CND.validate_cnds(cnds)">cnds</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="            CND (causaliq_core.bn.dist.cnd.CND)" href="../bn_dist_cnd/#causaliq_core.bn.dist.cnd.CND">CND</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="parents (causaliq_core.bn.dist.CND.validate_cnds(parents))" href="#causaliq_core.bn.dist.CND.validate_cnds(parents)">parents</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </span></code></pre></div>
 
@@ -5324,7 +5503,7 @@ and with graph structure.</p>
 
 <a href="#causaliq_core.bn.dist.CND.validate_parents" class="headerlink" title="Permanent link">&para;</a></h5>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">validate_parents</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="node (causaliq_core.bn.dist.CND.validate_parents(node))" href="#causaliq_core.bn.dist.CND.validate_parents(node)">node</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="parents (causaliq_core.bn.dist.CND.validate_parents(parents))" href="#causaliq_core.bn.dist.CND.validate_parents(parents)">parents</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="n"><a class="autorefs autorefs-internal" title="node_values (causaliq_core.bn.dist.CND.validate_parents(node_values))" href="#causaliq_core.bn.dist.CND.validate_parents(node_values)">node_values</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="node (causaliq_core.bn.dist.CND.validate_parents(node))" href="#causaliq_core.bn.dist.CND.validate_parents(node)">node</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="parents (causaliq_core.bn.dist.CND.validate_parents(parents))" href="#causaliq_core.bn.dist.CND.validate_parents(parents)">parents</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="n"><a class="autorefs autorefs-internal" title="node_values (causaliq_core.bn.dist.CND.validate_parents(node_values))" href="#causaliq_core.bn.dist.CND.validate_parents(node_values)">node_values</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </span></code></pre></div>
 
@@ -5388,12 +5567,40 @@ and the DAG structure.</p>
 
 <a href="#causaliq_core.bn.dist.CPT" class="headerlink" title="Permanent link">&para;</a></h4>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">CPT</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="pmfs (causaliq_core.bn.dist.CPT(pmfs))" href="#causaliq_core.bn.dist.CPT(pmfs)">pmfs</a></span><span class="p">:</span> <span class="n"><span title="typing.Union">Union</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">],</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]]]],</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="pmfs (causaliq_core.bn.dist.CPT(pmfs))" href="#causaliq_core.bn.dist.CPT(pmfs)">pmfs</a></span><span class="p">:</span> <span class="n"><span title="typing.Union">Union</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">],</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]]]],</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><a class="autorefs autorefs-internal" title="estimated (causaliq_core.bn.dist.CPT(estimated))" href="#causaliq_core.bn.dist.CPT(estimated)">estimated</a></span><span class="p">:</span> <span class="n"><span title="int">int</span></span> <span class="o">=</span> <span class="mi">0</span><span class="p">,</span>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="p">)</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
+
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            CPT (causaliq_core.bn.dist.CPT)" href="#causaliq_core.bn.dist.CPT" id="mermaid-link-causaliq_core.bn.dist.CPT"></a>
+                  <a class="autorefs autorefs-internal" title="            CND (causaliq_core.bn.dist.cnd.CND)" href="../bn_dist_cnd/#causaliq_core.bn.dist.cnd.CND" id="mermaid-link-causaliq_core.bn.dist.cnd.CND"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_core.bn.dist.CPT">
+              flowchart TD
+              causaliq_core.bn.dist.CPT[CPT]
+              causaliq_core.bn.dist.cnd.CND[CND]
+
+                              causaliq_core.bn.dist.cnd.CND --> causaliq_core.bn.dist.CPT
+                
+
+
+              click causaliq_core.bn.dist.CPT href "" "causaliq_core.bn.dist.CPT"
+              click causaliq_core.bn.dist.cnd.CND href "" "causaliq_core.bn.dist.cnd.CND"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_core.bn.dist.CPT');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
 
 
         <p>Base class for conditional probability tables.</p>
@@ -5403,7 +5610,7 @@ and the DAG structure.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_core.bn.dist.CPT(pmfs)" class="doc doc-heading doc-heading-parameter">              <b><code>pmfs</code></b>
-<a href="#causaliq_core.bn.dist.CPT(pmfs)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.Union">Union</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="float">float</span>], <span title="typing.List">List</span>[<span title="typing.Tuple">Tuple</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>], <span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="float">float</span>]]]]</code>)
+<a href="#causaliq_core.bn.dist.CPT(pmfs)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.Union">Union</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="float">float</span>], <span title="list">list</span>[<span title="tuple">tuple</span>[<span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>], <span title="dict">dict</span>[<span title="str">str</span>, <span title="float">float</span>]]]]</code>)
           –
           <div class="doc-md-description">
             <p>A pmf of {value: prob} for parentless nodes OR
@@ -5577,7 +5784,7 @@ list of tuples ({parent: value}, {value: prob}).</p>
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -5655,7 +5862,7 @@ rounding errors</p>
 
 
 <a href="#causaliq_core.bn.dist.CPT.cdist" class="headerlink" title="Permanent link">&para;</a></h5>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">cdist</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="parental_values (causaliq_core.bn.dist.CPT.cdist(parental_values))" href="#causaliq_core.bn.dist.CPT.cdist(parental_values)">parental_values</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">cdist</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="parental_values (causaliq_core.bn.dist.CPT.cdist(parental_values))" href="#causaliq_core.bn.dist.CPT.cdist(parental_values)">parental_values</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -5668,7 +5875,7 @@ parental values.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h6 id="causaliq_core.bn.dist.CPT.cdist(parental_values)" class="doc doc-heading doc-heading-parameter">              <b><code>parental_values</code></b>
-<a href="#causaliq_core.bn.dist.CPT.cdist(parental_values)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="typing.Optional">Optional</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>, default:
+<a href="#causaliq_core.bn.dist.CPT.cdist(parental_values)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>] | None</code>, default:
                   <code>None</code>
 )
           –
@@ -5718,10 +5925,10 @@ for non-orphans.</p>
 <a href="#causaliq_core.bn.dist.CPT.fit" class="headerlink" title="Permanent link">&para;</a></h5>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">fit</span><span class="p">(</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="node (causaliq_core.bn.dist.CPT.fit(node))" href="#causaliq_core.bn.dist.CPT.fit(node)">node</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><a class="autorefs autorefs-internal" title="parents (causaliq_core.bn.dist.CPT.fit(parents))" href="#causaliq_core.bn.dist.CPT.fit(parents)">parents</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="o">...</span><span class="p">]],</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><a class="autorefs autorefs-internal" title="parents (causaliq_core.bn.dist.CPT.fit(parents))" href="#causaliq_core.bn.dist.CPT.fit(parents)">parents</a></span><span class="p">:</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><a class="autorefs autorefs-internal" title="data (causaliq_core.bn.dist.CPT.fit(data))" href="#causaliq_core.bn.dist.CPT.fit(data)">data</a></span><span class="p">:</span> <span class="n"><span title="typing.Union">Union</span></span><span class="p">[</span><span class="n"><a class="autorefs autorefs-internal" title="            BNFit (causaliq_core.bn.bnfit.BNFit)" href="../bn_bnfit/#causaliq_core.bn.bnfit.BNFit">BNFit</a></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">],</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n"><a class="autorefs autorefs-internal" title="autocomplete (causaliq_core.bn.dist.CPT.fit(autocomplete))" href="#causaliq_core.bn.dist.CPT.fit(autocomplete)">autocomplete</a></span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="type">type</span></span><span class="p">,</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]],</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="int">int</span></span><span class="p">]]</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="type">type</span></span><span class="p">,</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]],</span> <span class="n"><span title="int">int</span></span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -5741,7 +5948,7 @@ for non-orphans.</p>
         </li>
         <li class="doc-section-item field-body">
 <h6 id="causaliq_core.bn.dist.CPT.fit(parents)" class="doc doc-heading doc-heading-parameter">              <b><code>parents</code></b>
-<a href="#causaliq_core.bn.dist.CPT.fit(parents)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="typing.Optional">Optional</span>[<span title="typing.Tuple">Tuple</span>[<span title="str">str</span>, ...]]</code>)
+<a href="#causaliq_core.bn.dist.CPT.fit(parents)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="tuple">tuple</span>[<span title="str">str</span>, ...] | None</code>)
           –
           <div class="doc-md-description">
             <p>Parents of node.</p>
@@ -5772,21 +5979,21 @@ combinations of parental values that don't occur in the data.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.Tuple">Tuple</span>[<span title="type">type</span>, <span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]]</code>
+              <code><span title="tuple">tuple</span>[<span title="type">type</span>, <span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]]</code>
           –
           <div class="doc-md-description">
             <p>Tuple of (cnd_spec, estimated_pmfs) where</p>
           </div>
         </li>
         <li class="doc-section-item field-body">
-              <code><span title="typing.Optional">Optional</span>[<span title="int">int</span>]</code>
+              <code><span title="int">int</span> | None</code>
           –
           <div class="doc-md-description">
             <p>cnd_spec is (CPT class, cpt_spec for CPT())</p>
           </div>
         </li>
         <li class="doc-section-item field-body">
-              <code><span title="typing.Tuple">Tuple</span>[<span title="typing.Tuple">Tuple</span>[<span title="type">type</span>, <span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]], <span title="typing.Optional">Optional</span>[<span title="int">int</span>]]</code>
+              <code><span title="tuple">tuple</span>[<span title="tuple">tuple</span>[<span title="type">type</span>, <span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]], <span title="int">int</span> | None]</code>
           –
           <div class="doc-md-description">
             <p>estimated_pmfs is int, # estimated pmfs.</p>
@@ -5808,7 +6015,7 @@ combinations of parental values that don't occur in the data.</p>
 
 
 <a href="#causaliq_core.bn.dist.CPT.node_values" class="headerlink" title="Permanent link">&para;</a></h5>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">node_values</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">node_values</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -5819,7 +6026,7 @@ combinations of parental values that don't occur in the data.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.List">List</span>[<span title="str">str</span>]</code>
+              <code><span title="list">list</span>[<span title="str">str</span>]</code>
           –
           <div class="doc-md-description">
             <p>Node values in alphabetical order.</p>
@@ -5864,7 +6071,7 @@ values for each combination of possible node values.</p>
 
 
 <a href="#causaliq_core.bn.dist.CPT.parents" class="headerlink" title="Permanent link">&para;</a></h5>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">parents</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">parents</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -5875,7 +6082,7 @@ values for each combination of possible node values.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.List">List</span>[<span title="str">str</span>]</code>
+              <code><span title="list">list</span>[<span title="str">str</span>]</code>
           –
           <div class="doc-md-description">
             <p>Parent node names in alphabetical order.</p>
@@ -5897,7 +6104,7 @@ values for each combination of possible node values.</p>
 
 
 <a href="#causaliq_core.bn.dist.CPT.random_value" class="headerlink" title="Permanent link">&para;</a></h5>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">random_value</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="pvs (causaliq_core.bn.dist.CPT.random_value(pvs))" href="#causaliq_core.bn.dist.CPT.random_value(pvs)">pvs</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="n"><span title="str">str</span></span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">random_value</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="pvs (causaliq_core.bn.dist.CPT.random_value(pvs))" href="#causaliq_core.bn.dist.CPT.random_value(pvs)">pvs</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="str">str</span></span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -5909,7 +6116,7 @@ values for each combination of possible node values.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h6 id="causaliq_core.bn.dist.CPT.random_value(pvs)" class="doc doc-heading doc-heading-parameter">              <b><code>pvs</code></b>
-<a href="#causaliq_core.bn.dist.CPT.random_value(pvs)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="typing.Optional">Optional</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>)
+<a href="#causaliq_core.bn.dist.CPT.random_value(pvs)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>] | None</code>)
           –
           <div class="doc-md-description">
             <p>Parental values, {parent1: value1, ...}.</p>
@@ -5943,7 +6150,7 @@ values for each combination of possible node values.</p>
 
 
 <a href="#causaliq_core.bn.dist.CPT.to_spec" class="headerlink" title="Permanent link">&para;</a></h5>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">to_spec</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="name_map (causaliq_core.bn.dist.CPT.to_spec(name_map))" href="#causaliq_core.bn.dist.CPT.to_spec(name_map)">name_map</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">to_spec</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="name_map (causaliq_core.bn.dist.CPT.to_spec(name_map))" href="#causaliq_core.bn.dist.CPT.to_spec(name_map)">name_map</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -5956,7 +6163,7 @@ renaming nodes according to a name map.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h6 id="causaliq_core.bn.dist.CPT.to_spec(name_map)" class="doc doc-heading doc-heading-parameter">              <b><code>name_map</code></b>
-<a href="#causaliq_core.bn.dist.CPT.to_spec(name_map)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]</code>)
+<a href="#causaliq_core.bn.dist.CPT.to_spec(name_map)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>]</code>)
           –
           <div class="doc-md-description">
             <p>Map of node names {old: new}.</p>
@@ -5968,7 +6175,7 @@ renaming nodes according to a name map.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>
+              <code><span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>
           –
           <div class="doc-md-description">
             <p>CPT specification with renamed nodes.</p>
@@ -6014,7 +6221,7 @@ renaming nodes according to a name map.</p>
 
 <a href="#causaliq_core.bn.dist.CPT.validate_cnds" class="headerlink" title="Permanent link">&para;</a></h5>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">validate_cnds</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="nodes (causaliq_core.bn.dist.CPT.validate_cnds(nodes))" href="#causaliq_core.bn.dist.CPT.validate_cnds(nodes)">nodes</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="cnds (causaliq_core.bn.dist.CPT.validate_cnds(cnds))" href="#causaliq_core.bn.dist.CPT.validate_cnds(cnds)">cnds</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="            CND (causaliq_core.bn.dist.cnd.CND)" href="../bn_dist_cnd/#causaliq_core.bn.dist.cnd.CND">CND</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="parents (causaliq_core.bn.dist.CPT.validate_cnds(parents))" href="#causaliq_core.bn.dist.CPT.validate_cnds(parents)">parents</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="nodes (causaliq_core.bn.dist.CPT.validate_cnds(nodes))" href="#causaliq_core.bn.dist.CPT.validate_cnds(nodes)">nodes</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="cnds (causaliq_core.bn.dist.CPT.validate_cnds(cnds))" href="#causaliq_core.bn.dist.CPT.validate_cnds(cnds)">cnds</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="            CND (causaliq_core.bn.dist.cnd.CND)" href="../bn_dist_cnd/#causaliq_core.bn.dist.cnd.CND">CND</a></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="parents (causaliq_core.bn.dist.CPT.validate_cnds(parents))" href="#causaliq_core.bn.dist.CPT.validate_cnds(parents)">parents</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </span></code></pre></div>
 
@@ -6086,7 +6293,7 @@ and with graph structure.</p>
 
 <a href="#causaliq_core.bn.dist.CPT.validate_parents" class="headerlink" title="Permanent link">&para;</a></h5>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">validate_parents</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="node (causaliq_core.bn.dist.CPT.validate_parents(node))" href="#causaliq_core.bn.dist.CPT.validate_parents(node)">node</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="parents (causaliq_core.bn.dist.CPT.validate_parents(parents))" href="#causaliq_core.bn.dist.CPT.validate_parents(parents)">parents</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="n"><a class="autorefs autorefs-internal" title="node_values (causaliq_core.bn.dist.CPT.validate_parents(node_values))" href="#causaliq_core.bn.dist.CPT.validate_parents(node_values)">node_values</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="node (causaliq_core.bn.dist.CPT.validate_parents(node))" href="#causaliq_core.bn.dist.CPT.validate_parents(node)">node</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="parents (causaliq_core.bn.dist.CPT.validate_parents(parents))" href="#causaliq_core.bn.dist.CPT.validate_parents(parents)">parents</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="n"><a class="autorefs autorefs-internal" title="node_values (causaliq_core.bn.dist.CPT.validate_parents(node_values))" href="#causaliq_core.bn.dist.CPT.validate_parents(node_values)">node_values</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </span></code></pre></div>
 
@@ -6108,7 +6315,7 @@ with other relevant CPTs and the DAG structure.</p>
         </li>
         <li class="doc-section-item field-body">
 <h6 id="causaliq_core.bn.dist.CPT.validate_parents(parents)" class="doc doc-heading doc-heading-parameter">              <b><code>parents</code></b>
-<a href="#causaliq_core.bn.dist.CPT.validate_parents(parents)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.List">List</span>[<span title="str">str</span>]]</code>)
+<a href="#causaliq_core.bn.dist.CPT.validate_parents(parents)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="list">list</span>[<span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>Parents of all nodes {node: parents}.</p>
@@ -6116,7 +6323,7 @@ with other relevant CPTs and the DAG structure.</p>
         </li>
         <li class="doc-section-item field-body">
 <h6 id="causaliq_core.bn.dist.CPT.validate_parents(node_values)" class="doc doc-heading doc-heading-parameter">              <b><code>node_values</code></b>
-<a href="#causaliq_core.bn.dist.CPT.validate_parents(node_values)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.List">List</span>[<span title="str">str</span>]]</code>)
+<a href="#causaliq_core.bn.dist.CPT.validate_parents(node_values)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="list">list</span>[<span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>Values of each cat. node {node: values}.</p>
@@ -6160,10 +6367,11 @@ value combinations.</p>
 
 
 <a href="#causaliq_core.bn.dist.LinGauss" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">LinGauss</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="lg (causaliq_core.bn.dist.LinGauss(lg))" href="#causaliq_core.bn.dist.LinGauss(lg)">lg</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">])</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">LinGauss</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="lg (causaliq_core.bn.dist.LinGauss(lg))" href="#causaliq_core.bn.dist.LinGauss(lg)">lg</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">])</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
+
 
 
         <p>Conditional Linear Gaussian Distribution.</p>
@@ -6173,7 +6381,7 @@ value combinations.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_core.bn.dist.LinGauss(lg)" class="doc doc-heading doc-heading-parameter">              <b><code>lg</code></b>
-<a href="#causaliq_core.bn.dist.LinGauss(lg)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>)
+<a href="#causaliq_core.bn.dist.LinGauss(lg)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>)
           –
           <div class="doc-md-description">
             <p>Specification of Linear Gaussian in following form:
@@ -6309,7 +6517,7 @@ value combinations.</p>
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -6385,7 +6593,7 @@ rounding errors</p>
 
 
 <a href="#causaliq_core.bn.dist.LinGauss.cdist" class="headerlink" title="Permanent link">&para;</a></h5>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">cdist</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="parental_values (causaliq_core.bn.dist.LinGauss.cdist(parental_values))" href="#causaliq_core.bn.dist.LinGauss.cdist(parental_values)">parental_values</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="float">float</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">cdist</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="parental_values (causaliq_core.bn.dist.LinGauss.cdist(parental_values))" href="#causaliq_core.bn.dist.LinGauss.cdist(parental_values)">parental_values</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="float">float</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -6397,7 +6605,7 @@ rounding errors</p>
     <ul>
         <li class="doc-section-item field-body">
 <h6 id="causaliq_core.bn.dist.LinGauss.cdist(parental_values)" class="doc doc-heading doc-heading-parameter">              <b><code>parental_values</code></b>
-<a href="#causaliq_core.bn.dist.LinGauss.cdist(parental_values)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="typing.Optional">Optional</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="float">float</span>]]</code>, default:
+<a href="#causaliq_core.bn.dist.LinGauss.cdist(parental_values)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="float">float</span>] | None</code>, default:
                   <code>None</code>
 )
           –
@@ -6412,7 +6620,7 @@ for non-orphans.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.Tuple">Tuple</span>[<span title="float">float</span>, <span title="float">float</span>]</code>
+              <code><span title="tuple">tuple</span>[<span title="float">float</span>, <span title="float">float</span>]</code>
           –
           <div class="doc-md-description">
             <p>Tuple of (mean, sd) of child Gaussian distribution.</p>
@@ -6459,10 +6667,10 @@ for non-orphans.</p>
 <a href="#causaliq_core.bn.dist.LinGauss.fit" class="headerlink" title="Permanent link">&para;</a></h5>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">fit</span><span class="p">(</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="node (causaliq_core.bn.dist.LinGauss.fit(node))" href="#causaliq_core.bn.dist.LinGauss.fit(node)">node</a></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><a class="autorefs autorefs-internal" title="parents (causaliq_core.bn.dist.LinGauss.fit(parents))" href="#causaliq_core.bn.dist.LinGauss.fit(parents)">parents</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="o">...</span><span class="p">]],</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><a class="autorefs autorefs-internal" title="parents (causaliq_core.bn.dist.LinGauss.fit(parents))" href="#causaliq_core.bn.dist.LinGauss.fit(parents)">parents</a></span><span class="p">:</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="o">...</span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">,</span>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><a class="autorefs autorefs-internal" title="data (causaliq_core.bn.dist.LinGauss.fit(data))" href="#causaliq_core.bn.dist.LinGauss.fit(data)">data</a></span><span class="p">:</span> <span class="n"><span title="typing.Union">Union</span></span><span class="p">[</span><span class="n"><span title="data.pandas.Pandas">Pandas</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="            BNFit (causaliq_core.bn.bnfit.BNFit)" href="../bn_bnfit/#causaliq_core.bn.bnfit.BNFit">BNFit</a></span><span class="p">],</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="n"><a class="autorefs autorefs-internal" title="autocomplete (causaliq_core.bn.dist.LinGauss.fit(autocomplete))" href="#causaliq_core.bn.dist.LinGauss.fit(autocomplete)">autocomplete</a></span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="type">type</span></span><span class="p">,</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]],</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="int">int</span></span><span class="p">]]</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="type">type</span></span><span class="p">,</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]],</span> <span class="n"><span title="int">int</span></span> <span class="o">|</span> <span class="kc">None</span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -6482,7 +6690,7 @@ for non-orphans.</p>
         </li>
         <li class="doc-section-item field-body">
 <h6 id="causaliq_core.bn.dist.LinGauss.fit(parents)" class="doc doc-heading doc-heading-parameter">              <b><code>parents</code></b>
-<a href="#causaliq_core.bn.dist.LinGauss.fit(parents)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="typing.Optional">Optional</span>[<span title="typing.Tuple">Tuple</span>[<span title="str">str</span>, ...]]</code>)
+<a href="#causaliq_core.bn.dist.LinGauss.fit(parents)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="tuple">tuple</span>[<span title="str">str</span>, ...] | None</code>)
           –
           <div class="doc-md-description">
             <p>Parents of node.</p>
@@ -6512,7 +6720,7 @@ for non-orphans.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.Tuple">Tuple</span>[<span title="typing.Tuple">Tuple</span>[<span title="type">type</span>, <span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]], <span title="typing.Optional">Optional</span>[<span title="int">int</span>]]</code>
+              <code><span title="tuple">tuple</span>[<span title="tuple">tuple</span>[<span title="type">type</span>, <span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]], <span title="int">int</span> | None]</code>
           –
           <div class="doc-md-description">
             <p>Tuple of (lg_spec, None) where lg is (LinGauss class, lg_spec).</p>
@@ -6553,7 +6761,7 @@ for non-orphans.</p>
 
 
 <a href="#causaliq_core.bn.dist.LinGauss.parents" class="headerlink" title="Permanent link">&para;</a></h5>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">parents</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">parents</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -6564,7 +6772,7 @@ for non-orphans.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.List">List</span>[<span title="str">str</span>]</code>
+              <code><span title="list">list</span>[<span title="str">str</span>]</code>
           –
           <div class="doc-md-description">
             <p>Parent node names in alphabetical order.</p>
@@ -6586,7 +6794,7 @@ for non-orphans.</p>
 
 
 <a href="#causaliq_core.bn.dist.LinGauss.random_value" class="headerlink" title="Permanent link">&para;</a></h5>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">random_value</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="pvs (causaliq_core.bn.dist.LinGauss.random_value(pvs))" href="#causaliq_core.bn.dist.LinGauss.random_value(pvs)">pvs</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="n"><span title="float">float</span></span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">random_value</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="pvs (causaliq_core.bn.dist.LinGauss.random_value(pvs))" href="#causaliq_core.bn.dist.LinGauss.random_value(pvs)">pvs</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="float">float</span></span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -6598,7 +6806,7 @@ for non-orphans.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h6 id="causaliq_core.bn.dist.LinGauss.random_value(pvs)" class="doc doc-heading doc-heading-parameter">              <b><code>pvs</code></b>
-<a href="#causaliq_core.bn.dist.LinGauss.random_value(pvs)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="typing.Optional">Optional</span>[<span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="float">float</span>]]</code>)
+<a href="#causaliq_core.bn.dist.LinGauss.random_value(pvs)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="float">float</span>] | None</code>)
           –
           <div class="doc-md-description">
             <p>Parental values, {parent1: value1, ...}.</p>
@@ -6632,7 +6840,7 @@ for non-orphans.</p>
 
 
 <a href="#causaliq_core.bn.dist.LinGauss.to_spec" class="headerlink" title="Permanent link">&para;</a></h5>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">to_spec</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="name_map (causaliq_core.bn.dist.LinGauss.to_spec(name_map))" href="#causaliq_core.bn.dist.LinGauss.to_spec(name_map)">name_map</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">to_spec</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="name_map (causaliq_core.bn.dist.LinGauss.to_spec(name_map))" href="#causaliq_core.bn.dist.LinGauss.to_spec(name_map)">name_map</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -6645,7 +6853,7 @@ renaming nodes according to a name map.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h6 id="causaliq_core.bn.dist.LinGauss.to_spec(name_map)" class="doc doc-heading doc-heading-parameter">              <b><code>name_map</code></b>
-<a href="#causaliq_core.bn.dist.LinGauss.to_spec(name_map)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]</code>)
+<a href="#causaliq_core.bn.dist.LinGauss.to_spec(name_map)" class="headerlink" title="Permanent link">&para;</a></h6>              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>]</code>)
           –
           <div class="doc-md-description">
             <p>Map of node names {old: new}.</p>
@@ -6657,7 +6865,7 @@ renaming nodes according to a name map.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>
+              <code><span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>
           –
           <div class="doc-md-description">
             <p>LinGauss specification with renamed nodes.</p>
@@ -6699,7 +6907,7 @@ renaming nodes according to a name map.</p>
 
 <a href="#causaliq_core.bn.dist.LinGauss.validate_parents" class="headerlink" title="Permanent link">&para;</a></h5>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">validate_parents</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_core.bn.dist.LinGauss.validate_parents(node)">node</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="causaliq_core.bn.dist.LinGauss.validate_parents(parents)">parents</span></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="n"><span title="causaliq_core.bn.dist.LinGauss.validate_parents(node_values)">node_values</span></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><span title="causaliq_core.bn.dist.LinGauss.validate_parents(node)">node</span></span><span class="p">:</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="causaliq_core.bn.dist.LinGauss.validate_parents(parents)">parents</span></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="n"><span title="causaliq_core.bn.dist.LinGauss.validate_parents(node_values)">node_values</span></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </span></code></pre></div>
 
@@ -6733,10 +6941,11 @@ renaming nodes according to a name map.</p>
 
 
 <a href="#causaliq_core.bn.dist.NodeValueCombinations" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">NodeValueCombinations</span><span class="p">(</span><span class="n"><span title="causaliq_core.bn.dist.NodeValueCombinations(node_values)">node_values</span></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="n"><span title="causaliq_core.bn.dist.NodeValueCombinations(sort)">sort</span></span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">NodeValueCombinations</span><span class="p">(</span><span class="n"><span title="causaliq_core.bn.dist.NodeValueCombinations(node_values)">node_values</span></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]],</span> <span class="n"><span title="causaliq_core.bn.dist.NodeValueCombinations(sort)">sort</span></span><span class="p">:</span> <span class="n"><span title="bool">bool</span></span> <span class="o">=</span> <span class="kc">True</span><span class="p">)</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
+
 
 
         <p>Iterable over all combinations of node values</p>
@@ -6745,6 +6954,103 @@ renaming nodes according to a name map.</p>
                   alphabetic order</p>
 
           
+
+
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Returned by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Bayesian Networks</span>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn/#bayesian-networks-module">Bayesian Networks Module</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn/#module-structure">Module Structure</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn/#causaliq_core.bn">bn</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn/#causaliq_core.bn.NodeValueCombinations">NodeValueCombinations</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../bn/#causaliq_core.bn.NodeValueCombinations.__iter__">__iter__</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>Distributions</span>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn_dist_cpt/#cpt-conditional-probability-table">CPT (Conditional Probability Table)</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn_dist_cpt/#api-reference">API Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn_dist_cpt/#causaliq_core.bn.dist.cpt">cpt</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../bn_dist_cpt/#causaliq_core.bn.dist.cpt.NodeValueCombinations">NodeValueCombinations</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../bn_dist_cpt/#causaliq_core.bn.dist.cpt.NodeValueCombinations.__iter__">__iter__</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="#distribution-classes">Distribution Classes</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#api-reference">API Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.bn.dist">dist</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.bn.dist.NodeValueCombinations">NodeValueCombinations</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_core.bn.dist.NodeValueCombinations.__iter__">__iter__</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+  </div>
+
 
 
 
@@ -6779,7 +7085,7 @@ renaming nodes according to a name map.</p>
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -6820,7 +7126,7 @@ renaming nodes according to a name map.</p>
 
 
 <a href="#causaliq_core.bn.dist.NodeValueCombinations.__next__" class="headerlink" title="Permanent link">&para;</a></h5>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">__next__</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">__next__</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -6953,10 +7259,10 @@ renaming nodes according to a name map.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

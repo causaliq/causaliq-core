@@ -17,7 +17,7 @@
       
       
       <link rel="icon" href="../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -25,10 +25,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2686,7 +2686,7 @@
 <h2 id="running-tests">Running Tests<a class="headerlink" href="#running-tests" title="Permanent link">&para;</a></h2>
 <h3 id="fast-development-workflow">Fast Development Workflow<a class="headerlink" href="#fast-development-workflow" title="Permanent link">&para;</a></h3>
 <p>Skip slow tests for quick feedback during development:
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>pytest<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;not slow&quot;</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>pytest<span class="w"> </span>-m<span class="w"> </span><span class="s2">"not slow"</span>
 </span></code></pre></div></p>
 <h3 id="full-test-suite">Full Test Suite<a class="headerlink" href="#full-test-suite" title="Permanent link">&para;</a></h3>
 <p>Run all tests including slow ones:
@@ -2694,13 +2694,13 @@
 </span></code></pre></div></p>
 <h3 id="specific-categories">Specific Categories<a class="headerlink" href="#specific-categories" title="Permanent link">&para;</a></h3>
 <p>Run only specific test categories:
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>pytest<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;unit&quot;</span><span class="w">           </span><span class="c1"># Only unit tests</span>
-</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>pytest<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;functional&quot;</span><span class="w">     </span><span class="c1"># Only functional tests  </span>
-</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>pytest<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;slow&quot;</span><span class="w">          </span><span class="c1"># Only slow tests</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>pytest<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;unit or functional and not slow&quot;</span><span class="w">  </span><span class="c1"># Complex combinations</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>pytest<span class="w"> </span>-m<span class="w"> </span><span class="s2">"unit"</span><span class="w">           </span><span class="c1"># Only unit tests</span>
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>pytest<span class="w"> </span>-m<span class="w"> </span><span class="s2">"functional"</span><span class="w">     </span><span class="c1"># Only functional tests  </span>
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>pytest<span class="w"> </span>-m<span class="w"> </span><span class="s2">"slow"</span><span class="w">          </span><span class="c1"># Only slow tests</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>pytest<span class="w"> </span>-m<span class="w"> </span><span class="s2">"unit or functional and not slow"</span><span class="w">  </span><span class="c1"># Complex combinations</span>
 </span></code></pre></div></p>
 <h3 id="coverage-without-slow-tests">Coverage Without Slow Tests<a class="headerlink" href="#coverage-without-slow-tests" title="Permanent link">&para;</a></h3>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>pytest<span class="w"> </span>--cov<span class="o">=</span>causaliq_core<span class="w"> </span>-m<span class="w"> </span><span class="s2">&quot;not slow&quot;</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>pytest<span class="w"> </span>--cov<span class="o">=</span>causaliq_core<span class="w"> </span>-m<span class="w"> </span><span class="s2">"not slow"</span>
 </span></code></pre></div>
 <h2 id="r-integration-tests">R Integration Tests<a class="headerlink" href="#r-integration-tests" title="Permanent link">&para;</a></h2>
 <p>R integration tests call real R/bnlearn via subprocess and are skipped
@@ -2718,7 +2718,7 @@ to the R session layer):</p>
 <li>Select <strong>R Integration</strong> in the left sidebar.</li>
 <li>Click <strong>Run workflow</strong> → <strong>Run workflow</strong>.</li>
 </ol>
-<p>The workflow runs on Ubuntu and Windows with Python 3.11. R packages are
+<p>The workflow runs on Ubuntu and Windows with Python 3.12. R packages are
 cached between runs to avoid reinstalling bnlearn from scratch each time.</p>
 <h2 id="environment-tests">Environment Tests<a class="headerlink" href="#environment-tests" title="Permanent link">&para;</a></h2>
 <p>The <code>tests/functional/test_environment.py</code> tests are marked as <code>slow</code> because they:
@@ -2812,10 +2812,10 @@ cached between runs to avoid reinstalling bnlearn from scratch each time.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

@@ -19,7 +19,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -27,10 +27,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2901,7 +2901,7 @@ field-value weights, with a default of 1.0 for unspecified values.</p>
 
 <a href="#causaliq_core.utils.compute_weight" class="headerlink" title="Permanent link">&para;</a></h2>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">compute_weight</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="metadata (causaliq_core.utils.compute_weight(metadata))" href="#causaliq_core.utils.compute_weight(metadata)">metadata</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="weight_spec (causaliq_core.utils.compute_weight(weight_spec))" href="#causaliq_core.utils.compute_weight(weight_spec)">weight_spec</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]]</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="metadata (causaliq_core.utils.compute_weight(metadata))" href="#causaliq_core.utils.compute_weight(metadata)">metadata</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Any">Any</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="weight_spec (causaliq_core.utils.compute_weight(weight_spec))" href="#causaliq_core.utils.compute_weight(weight_spec)">weight_spec</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]]</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="float">float</span></span>
 </span></code></pre></div>
 
@@ -2918,7 +2918,7 @@ default weight of 1.0 is used.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h3 id="causaliq_core.utils.compute_weight(metadata)" class="doc doc-heading doc-heading-parameter">              <b><code>metadata</code></b>
-<a href="#causaliq_core.utils.compute_weight(metadata)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>)
+<a href="#causaliq_core.utils.compute_weight(metadata)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="typing.Any">Any</span>]</code>)
           –
           <div class="doc-md-description">
             <p>Dictionary of metadata field names to values.</p>
@@ -2926,7 +2926,7 @@ default weight of 1.0 is used.</p>
         </li>
         <li class="doc-section-item field-body">
 <h3 id="causaliq_core.utils.compute_weight(weight_spec)" class="doc doc-heading doc-heading-parameter">              <b><code>weight_spec</code></b>
-<a href="#causaliq_core.utils.compute_weight(weight_spec)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="float">float</span>]]</code>)
+<a href="#causaliq_core.utils.compute_weight(weight_spec)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="dict">dict</span>[<span title="str">str</span>, <span title="float">float</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>Mapping from metadata field to value-weight pairs.
@@ -2982,7 +2982,7 @@ compute_weight({"other": "value"}, weight_spec)
 
 
 <a href="#causaliq_core.utils.validate_weight_spec" class="headerlink" title="Permanent link">&para;</a></h2>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">validate_weight_spec</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="weight_spec (causaliq_core.utils.validate_weight_spec(weight_spec))" href="#causaliq_core.utils.validate_weight_spec(weight_spec)">weight_spec</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">validate_weight_spec</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="weight_spec (causaliq_core.utils.validate_weight_spec(weight_spec))" href="#causaliq_core.utils.validate_weight_spec(weight_spec)">weight_spec</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents first">
@@ -2999,7 +2999,7 @@ compute_weight({"other": "value"}, weight_spec)
     <ul>
         <li class="doc-section-item field-body">
 <h3 id="causaliq_core.utils.validate_weight_spec(weight_spec)" class="doc doc-heading doc-heading-parameter">              <b><code>weight_spec</code></b>
-<a href="#causaliq_core.utils.validate_weight_spec(weight_spec)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="float">float</span>]]</code>)
+<a href="#causaliq_core.utils.validate_weight_spec(weight_spec)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="dict">dict</span>[<span title="str">str</span>, <span title="float">float</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>Mapping from metadata field to value-weight pairs.</p>
@@ -3048,7 +3048,7 @@ WeightSpecError: Weight for 'action.pc' must be non-negative, got -1.0</p>
 
 
 <a href="#causaliq_core.utils.get_weight_fields" class="headerlink" title="Permanent link">&para;</a></h2>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">get_weight_fields</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="weight_spec (causaliq_core.utils.get_weight_fields(weight_spec))" href="#causaliq_core.utils.get_weight_fields(weight_spec)">weight_spec</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="n"><span title="set">set</span></span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">get_weight_fields</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="weight_spec (causaliq_core.utils.get_weight_fields(weight_spec))" href="#causaliq_core.utils.get_weight_fields(weight_spec)">weight_spec</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="n"><span title="set">set</span></span>
 </span></code></pre></div>
 
     <div class="doc doc-contents first">
@@ -3061,7 +3061,7 @@ WeightSpecError: Weight for 'action.pc' must be non-negative, got -1.0</p>
     <ul>
         <li class="doc-section-item field-body">
 <h3 id="causaliq_core.utils.get_weight_fields(weight_spec)" class="doc doc-heading doc-heading-parameter">              <b><code>weight_spec</code></b>
-<a href="#causaliq_core.utils.get_weight_fields(weight_spec)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="float">float</span>]]</code>)
+<a href="#causaliq_core.utils.get_weight_fields(weight_spec)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="dict">dict</span>[<span title="str">str</span>, <span title="float">float</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>Mapping from metadata field to value-weight pairs.</p>
@@ -3087,7 +3087,7 @@ WeightSpecError: Weight for 'action.pc' must be non-negative, got -1.0</p>
   <blockquote>
 <blockquote>
 <blockquote>
-<p _action_="'action'," _algorithm_="'algorithm'">weight_spec = {
+<p _action_ _algorithm_>weight_spec = {
 ...     "action": {"generate_graph": 1.0},
 ...     "algorithm": {"pc": 1.0},
 ... }
@@ -3116,10 +3116,60 @@ get_weight_fields(weight_spec)</p>
 
     <div class="doc doc-contents first">
 
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            WeightSpecError (causaliq_core.utils.WeightSpecError)" href="#causaliq_core.utils.WeightSpecError" id="mermaid-link-causaliq_core.utils.WeightSpecError"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_core.utils.WeightSpecError">
+              flowchart TD
+              causaliq_core.utils.WeightSpecError[WeightSpecError]
+
+              
+
+              click causaliq_core.utils.WeightSpecError href "" "causaliq_core.utils.WeightSpecError"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_core.utils.WeightSpecError');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
+
 
         <p>Exception raised for invalid weight specifications.</p>
 
           
+
+
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Raised by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Utils</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#weight-computation-utilities">Weight Computation Utilities</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_core.utils.validate_weight_spec">validate_weight_spec</a>
+  </span>
+
+      </li>
+  </ul>
+
+  </div>
+
 
 
 
@@ -3139,13 +3189,13 @@ get_weight_fields(weight_spec)</p>
 <p>Weight specifications are dictionaries mapping metadata field names to
 value-weight pairs:</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="n">weight_spec</span> <span class="o">=</span> <span class="p">{</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="s2">&quot;field_name&quot;</span><span class="p">:</span> <span class="p">{</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>        <span class="s2">&quot;value1&quot;</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>        <span class="s2">&quot;value2&quot;</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">,</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="s2">"field_name"</span><span class="p">:</span> <span class="p">{</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>        <span class="s2">"value1"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>        <span class="s2">"value2"</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">,</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="p">},</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="s2">&quot;another_field&quot;</span><span class="p">:</span> <span class="p">{</span>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>        <span class="s2">&quot;valueA&quot;</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">,</span>
-</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>        <span class="s2">&quot;valueB&quot;</span><span class="p">:</span> <span class="mf">1.2</span><span class="p">,</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="s2">"another_field"</span><span class="p">:</span> <span class="p">{</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>        <span class="s2">"valueA"</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">,</span>
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>        <span class="s2">"valueB"</span><span class="p">:</span> <span class="mf">1.2</span><span class="p">,</span>
 </span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>    <span class="p">},</span>
 </span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="p">}</span>
 </span></code></pre></div>
@@ -3162,44 +3212,44 @@ value-weight pairs:</p>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">causaliq_core.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">compute_weight</span>
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="n">weight_spec</span> <span class="o">=</span> <span class="p">{</span>
-</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    <span class="s2">&quot;action&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;generate_graph&quot;</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span> <span class="s2">&quot;migrate_trace&quot;</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">},</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="s2">&quot;algorithm&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;pc&quot;</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span> <span class="s2">&quot;fci&quot;</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">},</span>
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>    <span class="s2">"action"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"generate_graph"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span> <span class="s2">"migrate_trace"</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">},</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="s2">"algorithm"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"pc"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span> <span class="s2">"fci"</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">},</span>
 </span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a><span class="p">}</span>
 </span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>
 </span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="c1"># Both fields match</span>
-</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="n">metadata</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;action&quot;</span><span class="p">:</span> <span class="s2">&quot;migrate_trace&quot;</span><span class="p">,</span> <span class="s2">&quot;algorithm&quot;</span><span class="p">:</span> <span class="s2">&quot;fci&quot;</span><span class="p">}</span>
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="n">metadata</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"action"</span><span class="p">:</span> <span class="s2">"migrate_trace"</span><span class="p">,</span> <span class="s2">"algorithm"</span><span class="p">:</span> <span class="s2">"fci"</span><span class="p">}</span>
 </span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="n">compute_weight</span><span class="p">(</span><span class="n">metadata</span><span class="p">,</span> <span class="n">weight_spec</span><span class="p">)</span>  <span class="c1"># 0.5 * 0.8 = 0.4</span>
 </span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>
 </span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a><span class="c1"># Only action matches</span>
-</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="n">metadata</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;action&quot;</span><span class="p">:</span> <span class="s2">&quot;migrate_trace&quot;</span><span class="p">,</span> <span class="s2">&quot;algorithm&quot;</span><span class="p">:</span> <span class="s2">&quot;ges&quot;</span><span class="p">}</span>
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a><span class="n">metadata</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"action"</span><span class="p">:</span> <span class="s2">"migrate_trace"</span><span class="p">,</span> <span class="s2">"algorithm"</span><span class="p">:</span> <span class="s2">"ges"</span><span class="p">}</span>
 </span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a><span class="n">compute_weight</span><span class="p">(</span><span class="n">metadata</span><span class="p">,</span> <span class="n">weight_spec</span><span class="p">)</span>  <span class="c1"># 0.5 * 1.0 = 0.5</span>
 </span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>
 </span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a><span class="c1"># No matches - default weight</span>
-</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a><span class="n">metadata</span> <span class="o">=</span> <span class="p">{</span><span class="s2">&quot;network&quot;</span><span class="p">:</span> <span class="s2">&quot;asia&quot;</span><span class="p">}</span>
+</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a><span class="n">metadata</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"network"</span><span class="p">:</span> <span class="s2">"asia"</span><span class="p">}</span>
 </span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a><span class="n">compute_weight</span><span class="p">(</span><span class="n">metadata</span><span class="p">,</span> <span class="n">weight_spec</span><span class="p">)</span>  <span class="c1"># 1.0</span>
 </span></code></pre></div>
 <h3 id="validating-weight-specifications">Validating Weight Specifications<a class="headerlink" href="#validating-weight-specifications" title="Permanent link">&para;</a></h3>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">causaliq_core.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">validate_weight_spec</span><span class="p">,</span> <span class="n">WeightSpecError</span>
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
 </span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="c1"># Valid specification</span>
-</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="n">validate_weight_spec</span><span class="p">({</span><span class="s2">&quot;action&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;pc&quot;</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span> <span class="s2">&quot;fci&quot;</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">}})</span>  <span class="c1"># OK</span>
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="n">validate_weight_spec</span><span class="p">({</span><span class="s2">"action"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"pc"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span> <span class="s2">"fci"</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">}})</span>  <span class="c1"># OK</span>
 </span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>
 </span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a><span class="c1"># Invalid - negative weight</span>
 </span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a><span class="k">try</span><span class="p">:</span>
-</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="n">validate_weight_spec</span><span class="p">({</span><span class="s2">&quot;action&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;pc&quot;</span><span class="p">:</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">}})</span>
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>    <span class="n">validate_weight_spec</span><span class="p">({</span><span class="s2">"action"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"pc"</span><span class="p">:</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">}})</span>
 </span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a><span class="k">except</span> <span class="n">WeightSpecError</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
-</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Invalid: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Invalid: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </span></code></pre></div>
 <h3 id="getting-weight-fields">Getting Weight Fields<a class="headerlink" href="#getting-weight-fields" title="Permanent link">&para;</a></h3>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">causaliq_core.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">get_weight_fields</span>
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>
 </span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="n">weight_spec</span> <span class="o">=</span> <span class="p">{</span>
-</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>    <span class="s2">&quot;action&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;generate_graph&quot;</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">},</span>
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>    <span class="s2">&quot;algorithm&quot;</span><span class="p">:</span> <span class="p">{</span><span class="s2">&quot;pc&quot;</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">},</span>
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>    <span class="s2">"action"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"generate_graph"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">},</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>    <span class="s2">"algorithm"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"pc"</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">},</span>
 </span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="p">}</span>
 </span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>
 </span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="n">fields</span> <span class="o">=</span> <span class="n">get_weight_fields</span><span class="p">(</span><span class="n">weight_spec</span><span class="p">)</span>
-</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="nb">print</span><span class="p">(</span><span class="n">fields</span><span class="p">)</span>  <span class="c1"># {&#39;action&#39;, &#39;algorithm&#39;}</span>
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="nb">print</span><span class="p">(</span><span class="n">fields</span><span class="p">)</span>  <span class="c1"># {'action', 'algorithm'}</span>
 </span></code></pre></div>
 <h2 id="workflow-integration">Workflow Integration<a class="headerlink" href="#workflow-integration" title="Permanent link">&para;</a></h2>
 <p>Weight specifications are used in workflow configurations for aggregation:</p>
@@ -3320,10 +3370,10 @@ or any other metadata field.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

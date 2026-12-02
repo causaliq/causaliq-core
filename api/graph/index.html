@@ -19,7 +19,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -27,10 +27,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -1764,12 +1764,12 @@
   <a href="#causaliq_core.graph.PDG-functions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Functions
+        Methods:
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Functions">
+    <nav class="md-nav" aria-label="Methods:">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -1958,12 +1958,12 @@
   <a href="#causaliq_core.graph.EdgeProbabilities-functions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Functions
+        Methods:
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Functions">
+    <nav class="md-nav" aria-label="Methods:">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -3433,12 +3433,12 @@
   <a href="#causaliq_core.graph.PDG-functions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Functions
+        Methods:
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Functions">
+    <nav class="md-nav" aria-label="Methods:">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -3627,12 +3627,12 @@
   <a href="#causaliq_core.graph.EdgeProbabilities-functions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Functions
+        Methods:
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Functions">
+    <nav class="md-nav" aria-label="Methods:">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -3796,7 +3796,7 @@
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="c1"># Check version compatibility</span>
 </span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="k">if</span> <span class="n">version</span> <span class="ow">in</span> <span class="n">BAYESYS_VERSIONS</span><span class="p">:</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Version </span><span class="si">{</span><span class="n">version</span><span class="si">}</span><span class="s2"> is supported&quot;</span><span class="p">)</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Version </span><span class="si">{</span><span class="n">version</span><span class="si">}</span><span class="s2"> is supported"</span><span class="p">)</span>
 </span></code></pre></div>
 <h2 id="functions">Functions<a class="headerlink" href="#functions" title="Permanent link">&para;</a></h2>
 <h3 id="adjmatcolumns"><code>adjmat(columns)</code><a class="headerlink" href="#adjmatcolumns" title="Permanent link">&para;</a></h3>
@@ -3819,9 +3819,9 @@
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
 </span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a><span class="c1"># Create a simple adjacency matrix</span>
 </span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a><span class="n">columns</span> <span class="o">=</span> <span class="p">{</span>
-</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="s1">&#39;A&#39;</span><span class="p">:</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>  <span class="c1"># No edge, directed edge, no edge</span>
-</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="s1">&#39;B&#39;</span><span class="p">:</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>  <span class="c1"># No edge, no edge, directed edge  </span>
-</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>    <span class="s1">&#39;C&#39;</span><span class="p">:</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span>   <span class="c1"># No edge, no edge, no edge</span>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>    <span class="s1">'A'</span><span class="p">:</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">0</span><span class="p">],</span>  <span class="c1"># No edge, directed edge, no edge</span>
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>    <span class="s1">'B'</span><span class="p">:</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">],</span>  <span class="c1"># No edge, no edge, directed edge  </span>
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>    <span class="s1">'C'</span><span class="p">:</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span>   <span class="c1"># No edge, no edge, no edge</span>
 </span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a><span class="p">}</span>
 </span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="n">adj_matrix</span> <span class="o">=</span> <span class="n">adjmat</span><span class="p">(</span><span class="n">columns</span><span class="p">)</span>
 </span></code></pre></div>
@@ -3840,7 +3840,7 @@
 </span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
 </span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a><span class="c1"># Check edge marking</span>
 </span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a><span class="k">if</span> <span class="n">edge_end</span> <span class="o">==</span> <span class="n">EdgeMark</span><span class="o">.</span><span class="n">ARROW</span><span class="p">:</span>
-</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;This end is directed&quot;</span><span class="p">)</span>
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>    <span class="nb">print</span><span class="p">(</span><span class="s2">"This end is directed"</span><span class="p">)</span>
 </span></code></pre></div>
 <h3 id="edgetype"><code>EdgeType</code><a class="headerlink" href="#edgetype" title="Permanent link">&para;</a></h3>
 <p>Enumeration of supported edge types and their symbols, combining start and end markings.</p>
@@ -3852,9 +3852,9 @@
 </span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>
 </span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a><span class="c1"># Access edge type components</span>
 </span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a><span class="n">edge</span> <span class="o">=</span> <span class="n">EdgeType</span><span class="o">.</span><span class="n">DIRECTED</span>
-</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Symbol: </span><span class="si">{</span><span class="n">edge</span><span class="o">.</span><span class="n">symbol</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Start: </span><span class="si">{</span><span class="n">edge</span><span class="o">.</span><span class="n">start_mark</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;End: </span><span class="si">{</span><span class="n">edge</span><span class="o">.</span><span class="n">end_mark</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Symbol: </span><span class="si">{</span><span class="n">edge</span><span class="o">.</span><span class="n">symbol</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Start: </span><span class="si">{</span><span class="n">edge</span><span class="o">.</span><span class="n">start_mark</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"End: </span><span class="si">{</span><span class="n">edge</span><span class="o">.</span><span class="n">end_mark</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </span></code></pre></div>
 <h2 id="reference">Reference<a class="headerlink" href="#reference" title="Permanent link">&para;</a></h2>
 
@@ -4017,7 +4017,7 @@
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -4040,10 +4040,68 @@
 
     <div class="doc doc-contents ">
 
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            NotDAGError (causaliq_core.graph.NotDAGError)" href="#causaliq_core.graph.NotDAGError" id="mermaid-link-causaliq_core.graph.NotDAGError"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_core.graph.NotDAGError">
+              flowchart TD
+              causaliq_core.graph.NotDAGError[NotDAGError]
+
+              
+
+              click causaliq_core.graph.NotDAGError href "" "causaliq_core.graph.NotDAGError"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_core.graph.NotDAGError');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
+
 
         <p>Indicate graph is not a DAG when one is expected.</p>
 
           
+
+
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Raised by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Graph</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_dag/#graph-dag-module">Graph DAG Module</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_dag/#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_dag/#causaliq_core.graph.dag-classes">Classes</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_dag/#causaliq_core.graph.dag.DAG">DAG</a>
+  </span>
+
+      </li>
+  </ul>
+
+  </div>
+
 
 
 
@@ -4074,6 +4132,29 @@
 
     <div class="doc doc-contents ">
 
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            EdgeMark (causaliq_core.graph.EdgeMark)" href="#causaliq_core.graph.EdgeMark" id="mermaid-link-causaliq_core.graph.EdgeMark"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_core.graph.EdgeMark">
+              flowchart TD
+              causaliq_core.graph.EdgeMark[EdgeMark]
+
+              
+
+              click causaliq_core.graph.EdgeMark href "" "causaliq_core.graph.EdgeMark"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_core.graph.EdgeMark');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
+
 
         <p>Supported 'ends' of an edge in a graph.</p>
 
@@ -4093,7 +4174,7 @@
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -4125,6 +4206,29 @@
 
     <div class="doc doc-contents ">
 
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            EdgeType (causaliq_core.graph.EdgeType)" href="#causaliq_core.graph.EdgeType" id="mermaid-link-causaliq_core.graph.EdgeType"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_core.graph.EdgeType">
+              flowchart TD
+              causaliq_core.graph.EdgeType[EdgeType]
+
+              
+
+              click causaliq_core.graph.EdgeType href "" "causaliq_core.graph.EdgeType"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_core.graph.EdgeType');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
+
 
         <p>Supported edge types and their symbols.</p>
 
@@ -4144,7 +4248,7 @@
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -4176,10 +4280,68 @@
 
     <div class="doc doc-contents ">
 
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            NotPDAGError (causaliq_core.graph.NotPDAGError)" href="#causaliq_core.graph.NotPDAGError" id="mermaid-link-causaliq_core.graph.NotPDAGError"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_core.graph.NotPDAGError">
+              flowchart TD
+              causaliq_core.graph.NotPDAGError[NotPDAGError]
+
+              
+
+              click causaliq_core.graph.NotPDAGError href "" "causaliq_core.graph.NotPDAGError"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_core.graph.NotPDAGError');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
+
 
         <p>Indicate graph is not a PDAG when one is expected.</p>
 
           
+
+
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Raised by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Graph</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdag/#graph-pdag-module">Graph PDAG Module</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdag/#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdag/#causaliq_core.graph.pdag-classes">Classes</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_pdag/#causaliq_core.graph.pdag.PDAG">PDAG</a>
+  </span>
+
+      </li>
+  </ul>
+
+  </div>
+
 
 
 
@@ -4206,15 +4368,16 @@
 
 
 <a href="#causaliq_core.graph.PDG" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">PDG</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="nodes (causaliq_core.graph.PDG(nodes))" href="#causaliq_core.graph.PDG(nodes)">nodes</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="edges (causaliq_core.graph.PDG(edges))" href="#causaliq_core.graph.PDG(edges)">edges</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="            EdgeProbabilities
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">PDG</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="nodes (causaliq_core.graph.PDG(nodes))" href="#causaliq_core.graph.PDG(nodes)">nodes</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="edges (causaliq_core.graph.PDG(edges))" href="#causaliq_core.graph.PDG(edges)">edges</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="            EdgeProbabilities
 
 
   
       dataclass
-   (causaliq_core.graph.pdg.EdgeProbabilities)" href="../graph_pdg/#causaliq_core.graph.pdg.EdgeProbabilities">EdgeProbabilities</a></span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span>
+   (causaliq_core.graph.pdg.EdgeProbabilities)" href="../graph_pdg/#causaliq_core.graph.pdg.EdgeProbabilities">EdgeProbabilities</a></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
+
 
 
         <p>Probabilistic Dependency Graph - distribution over SDG structures.</p>
@@ -4230,7 +4393,7 @@ different concept: a distribution over graphs rather than a single graph.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_core.graph.PDG(nodes)" class="doc doc-heading doc-heading-parameter">              <b><code>nodes</code></b>
-<a href="#causaliq_core.graph.PDG(nodes)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.List">List</span>[<span title="str">str</span>]</code>)
+<a href="#causaliq_core.graph.PDG(nodes)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="list">list</span>[<span title="str">str</span>]</code>)
           –
           <div class="doc-md-description">
             <p>List of node names in the graph.</p>
@@ -4238,12 +4401,12 @@ different concept: a distribution over graphs rather than a single graph.</p>
         </li>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_core.graph.PDG(edges)" class="doc doc-heading doc-heading-parameter">              <b><code>edges</code></b>
-<a href="#causaliq_core.graph.PDG(edges)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.Optional">Optional</span>[<span title="typing.Dict">Dict</span>[<span title="typing.Tuple">Tuple</span>[<span title="str">str</span>, <span title="str">str</span>], <a class="autorefs autorefs-internal" title="            EdgeProbabilities
+<a href="#causaliq_core.graph.PDG(edges)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="dict">dict</span>[<span title="tuple">tuple</span>[<span title="str">str</span>, <span title="str">str</span>], <a class="autorefs autorefs-internal" title="            EdgeProbabilities
 
 
   
       dataclass
-   (causaliq_core.graph.pdg.EdgeProbabilities)" href="../graph_pdg/#causaliq_core.graph.pdg.EdgeProbabilities">EdgeProbabilities</a>]]</code>, default:
+   (causaliq_core.graph.pdg.EdgeProbabilities)" href="../graph_pdg/#causaliq_core.graph.pdg.EdgeProbabilities">EdgeProbabilities</a>] | None</code>, default:
                   <code>None</code>
 )
           –
@@ -4320,7 +4483,7 @@ pdg.get_probabilities("A", "B").forward
     <ul>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_core.graph.PDG(nodes)" class="doc doc-heading doc-heading-parameter">              <b><code>nodes</code></b>
-<a href="#causaliq_core.graph.PDG(nodes)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.List">List</span>[<span title="str">str</span>]</code>)
+<a href="#causaliq_core.graph.PDG(nodes)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="list">list</span>[<span title="str">str</span>]</code>)
           –
           <div class="doc-md-description">
             <p>List of node names.</p>
@@ -4328,12 +4491,12 @@ pdg.get_probabilities("A", "B").forward
         </li>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_core.graph.PDG(edges)" class="doc doc-heading doc-heading-parameter">              <b><code>edges</code></b>
-<a href="#causaliq_core.graph.PDG(edges)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.Optional">Optional</span>[<span title="typing.Dict">Dict</span>[<span title="typing.Tuple">Tuple</span>[<span title="str">str</span>, <span title="str">str</span>], <a class="autorefs autorefs-internal" title="            EdgeProbabilities
+<a href="#causaliq_core.graph.PDG(edges)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="dict">dict</span>[<span title="tuple">tuple</span>[<span title="str">str</span>, <span title="str">str</span>], <a class="autorefs autorefs-internal" title="            EdgeProbabilities
 
 
   
       dataclass
-   (causaliq_core.graph.pdg.EdgeProbabilities)" href="../graph_pdg/#causaliq_core.graph.pdg.EdgeProbabilities">EdgeProbabilities</a>]]</code>, default:
+   (causaliq_core.graph.pdg.EdgeProbabilities)" href="../graph_pdg/#causaliq_core.graph.pdg.EdgeProbabilities">EdgeProbabilities</a>] | None</code>, default:
                   <code>None</code>
 )
           –
@@ -4345,6 +4508,128 @@ tuples (source, target) where source &lt; target alphabetically.</p>
     </ul>
 
           
+
+
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Returned by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Graph</span>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="#graph-module-overview">Graph Module Overview</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.graph-classes">Classes</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.graph.PDG">PDG</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.graph.PDG-functions">Methods:</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_core.graph.PDG.decompress">decompress</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#graph-pdg-module">Graph PDG Module</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg-classes">Classes</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg.PDG">PDG</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg.PDG-functions">Methods:</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg.PDG.decompress">decompress</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>I/O</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_io_common/#common-io-functions">Common I/O Functions</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_io_common/#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_io_common/#causaliq_core.graph.io.common.read_pdg">read_pdg</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+        <b class="doc doc-backlink-type">Used by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Graph</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>I/O</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_io_common/#common-io-functions">Common I/O Functions</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_io_common/#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_io_common/#causaliq_core.graph.io.common.write_pdg">write_pdg</a>
+  </span>
+
+      </li>
+  </ul>
+
+  </div>
+
 
 
 
@@ -4447,7 +4732,7 @@ tuples (source, target) where source &lt; target alphabetically.</p>
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -4456,7 +4741,7 @@ tuples (source, target) where source &lt; target alphabetically.</p>
 
 
 
-<h5 id="causaliq_core.graph.PDG-functions">Functions<a href="#causaliq_core.graph.PDG-functions" class="headerlink" title="Permanent link">&para;</a></h5>
+<h5 id="causaliq_core.graph.PDG-functions">Methods:<a href="#causaliq_core.graph.PDG-functions" class="headerlink" title="Permanent link">&para;</a></h5>
 
 <div class="doc doc-object doc-function">
 
@@ -4636,7 +4921,7 @@ forward/backward relative to alphabetical ordering.</p>
 
 
 <a href="#causaliq_core.graph.PDG.node_pairs" class="headerlink" title="Permanent link">&para;</a></h6>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">node_pairs</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Iterator">Iterator</span></span><span class="p">[</span><span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">node_pairs</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Iterator">Iterator</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -4647,7 +4932,7 @@ forward/backward relative to alphabetical ordering.</p>
 <p><span class="doc-section-title">Yields:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.Tuple">Tuple</span>[<span title="str">str</span>, <span title="str">str</span>]</code>
+              <code><span title="tuple">tuple</span>[<span title="str">str</span>, <span title="str">str</span>]</code>
           –
           <div class="doc-md-description">
             <p>Tuples (source, target) where source &lt; target alphabetically.</p>
@@ -4669,7 +4954,7 @@ forward/backward relative to alphabetical ordering.</p>
 
 
 <a href="#causaliq_core.graph.PDG.existing_edges" class="headerlink" title="Permanent link">&para;</a></h6>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">existing_edges</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Iterator">Iterator</span></span><span class="p">[</span><span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="            EdgeProbabilities
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">existing_edges</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Iterator">Iterator</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="            EdgeProbabilities
 
 
   
@@ -4685,7 +4970,7 @@ forward/backward relative to alphabetical ordering.</p>
 <p><span class="doc-section-title">Yields:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.Tuple">Tuple</span>[<span title="str">str</span>, <span title="str">str</span>, <a class="autorefs autorefs-internal" title="            EdgeProbabilities
+              <code><span title="tuple">tuple</span>[<span title="str">str</span>, <span title="str">str</span>, <a class="autorefs autorefs-internal" title="            EdgeProbabilities
 
 
   
@@ -5021,6 +5306,7 @@ The p_none value is derived as 1.0 - (forward + backward + undirected).</p>
     <div class="doc doc-contents ">
 
 
+
         <p>Probability distribution over edge states between two nodes.</p>
 <p>Stores probabilities for each possible edge state. The edge is stored
 with source node alphabetically before target node (canonical form).</p>
@@ -5094,6 +5380,232 @@ probs.p_directed
           
 
 
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Returned by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Graph</span>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="#graph-module-overview">Graph Module Overview</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.graph-classes">Classes</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.graph.PDG">PDG</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.graph.PDG-functions">Methods:</a>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_core.graph.PDG.existing_edges">existing_edges</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_core.graph.PDG.get_probabilities">get_probabilities</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#graph-pdg-module">Graph PDG Module</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg-classes">Classes</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg.PDG">PDG</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg.PDG-functions">Methods:</a>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg.PDG.existing_edges">existing_edges</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg.PDG.get_probabilities">get_probabilities</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+        <b class="doc doc-backlink-type">Used by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Graph</span>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="#graph-module-overview">Graph Module Overview</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.graph-classes">Classes</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_core.graph.PDG">PDG</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#graph-pdg-module">Graph PDG Module</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg-classes">Classes</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg.PDG">PDG</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg.PDG-functions">Methods:</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg.PDG.set_probabilities">set_probabilities</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+        <b class="doc doc-backlink-type">Yielded by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Graph</span>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="#graph-module-overview">Graph Module Overview</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.graph-classes">Classes</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.graph.PDG">PDG</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.graph.PDG-functions">Methods:</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_core.graph.PDG.existing_edges">existing_edges</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#graph-pdg-module">Graph PDG Module</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg-classes">Classes</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg.PDG">PDG</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg.PDG-functions">Methods:</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg.PDG.existing_edges">existing_edges</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+  </div>
+
+
+
 
 
 
@@ -5126,7 +5638,7 @@ probs.p_directed
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -5209,7 +5721,7 @@ probs.p_directed
 </div>
 
 
-<h5 id="causaliq_core.graph.EdgeProbabilities-functions">Functions<a href="#causaliq_core.graph.EdgeProbabilities-functions" class="headerlink" title="Permanent link">&para;</a></h5>
+<h5 id="causaliq_core.graph.EdgeProbabilities-functions">Methods:<a href="#causaliq_core.graph.EdgeProbabilities-functions" class="headerlink" title="Permanent link">&para;</a></h5>
 
 <div class="doc doc-object doc-function">
 
@@ -5286,6 +5798,29 @@ probs.p_directed
 
     <div class="doc doc-contents ">
 
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            GreedyDAGResult (causaliq_core.graph.GreedyDAGResult)" href="#causaliq_core.graph.GreedyDAGResult" id="mermaid-link-causaliq_core.graph.GreedyDAGResult"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_core.graph.GreedyDAGResult">
+              flowchart TD
+              causaliq_core.graph.GreedyDAGResult[GreedyDAGResult]
+
+              
+
+              click causaliq_core.graph.GreedyDAGResult href "" "causaliq_core.graph.GreedyDAGResult"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_core.graph.GreedyDAGResult');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
+
 
         <p>Result from PDG.to_dag_greedy().</p>
 
@@ -5337,6 +5872,77 @@ probs.p_directed
           
 
 
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Returned by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Graph</span>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="#graph-module-overview">Graph Module Overview</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.graph-classes">Classes</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.graph.PDG">PDG</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.graph.PDG-functions">Methods:</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_core.graph.PDG.to_dag_greedy">to_dag_greedy</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#graph-pdg-module">Graph PDG Module</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg-classes">Classes</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg.PDG">PDG</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg.PDG-functions">Methods:</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_pdg/#causaliq_core.graph.pdg.PDG.to_dag_greedy">to_dag_greedy</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+  </div>
 
 
 
@@ -5350,7 +5956,10 @@ probs.p_directed
 
 
 
-  <div class="doc doc-children">
+
+
+
+<div class="doc doc-children">
 
 
 
@@ -5480,10 +6089,10 @@ probs.p_directed
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

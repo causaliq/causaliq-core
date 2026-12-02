@@ -19,7 +19,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -27,10 +27,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -2718,7 +2718,7 @@
 
 
 <a href="#causaliq_core.utils.rndsf" class="headerlink" title="Permanent link">&para;</a></h2>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">rndsf</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="x (causaliq_core.utils.rndsf(x))" href="#causaliq_core.utils.rndsf(x)">x</a></span><span class="p">:</span> <span class="n"><span title="typing.Union">Union</span></span><span class="p">[</span><span class="n"><span title="int">int</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="sf (causaliq_core.utils.rndsf(sf))" href="#causaliq_core.utils.rndsf(sf)">sf</a></span><span class="p">:</span> <span class="n"><span title="int">int</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="zero (causaliq_core.utils.rndsf(zero))" href="#causaliq_core.utils.rndsf(zero)">zero</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="float">float</span></span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="str">str</span></span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">rndsf</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="x (causaliq_core.utils.rndsf(x))" href="#causaliq_core.utils.rndsf(x)">x</a></span><span class="p">:</span> <span class="n"><span title="typing.Union">Union</span></span><span class="p">[</span><span class="n"><span title="int">int</span></span><span class="p">,</span> <span class="n"><span title="float">float</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="sf (causaliq_core.utils.rndsf(sf))" href="#causaliq_core.utils.rndsf(sf)">sf</a></span><span class="p">:</span> <span class="n"><span title="int">int</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="zero (causaliq_core.utils.rndsf(zero))" href="#causaliq_core.utils.rndsf(zero)">zero</a></span><span class="p">:</span> <span class="n"><span title="float">float</span></span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="str">str</span></span>
 </span></code></pre></div>
 
     <div class="doc doc-contents first">
@@ -2746,7 +2746,7 @@
         </li>
         <li class="doc-section-item field-body">
 <h3 id="causaliq_core.utils.rndsf(zero)" class="doc doc-heading doc-heading-parameter">              <b><code>zero</code></b>
-<a href="#causaliq_core.utils.rndsf(zero)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="typing.Optional">Optional</span>[<span title="float">float</span>]</code>, default:
+<a href="#causaliq_core.utils.rndsf(zero)" class="headerlink" title="Permanent link">&para;</a></h3>              (<code><span title="float">float</span> | None</code>, default:
                   <code>None</code>
 )
           –
@@ -2790,11 +2790,11 @@
 
 <p><span class="doc-section-title">Examples:</span></p>
     <div class="language-pycon highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="gp">&gt;&gt;&gt; </span><span class="n">rndsf</span><span class="p">(</span><span class="mf">1.234567</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="go">&#39;1.23&#39;</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a><span class="go">'1.23'</span>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="gp">&gt;&gt;&gt; </span><span class="n">rndsf</span><span class="p">(</span><span class="mf">0.001234</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="go">&#39;0.00123&#39;</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="go">'0.00123'</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="gp">&gt;&gt;&gt; </span><span class="n">rndsf</span><span class="p">(</span><span class="mi">1234567</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="go">&#39;1230000&#39;</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="go">'1230000'</span>
 </span></code></pre></div>
 
           
@@ -2811,7 +2811,7 @@
 
 
 <a href="#causaliq_core.utils.ln" class="headerlink" title="Permanent link">&para;</a></h2>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">ln</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="x (causaliq_core.utils.ln(x))" href="#causaliq_core.utils.ln(x)">x</a></span><span class="p">:</span> <span class="n"><span title="float">float</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="base (causaliq_core.utils.ln(base))" href="#causaliq_core.utils.ln(base)">base</a></span><span class="p">:</span> <span class="n"><span title="typing.Union">Union</span></span><span class="p">[</span><span class="n"><span title="int">int</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">=</span> <span class="s1">&#39;e&#39;</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="float">float</span></span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">ln</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="x (causaliq_core.utils.ln(x))" href="#causaliq_core.utils.ln(x)">x</a></span><span class="p">:</span> <span class="n"><span title="float">float</span></span><span class="p">,</span> <span class="n"><a class="autorefs autorefs-internal" title="base (causaliq_core.utils.ln(base))" href="#causaliq_core.utils.ln(base)">base</a></span><span class="p">:</span> <span class="n"><span title="typing.Union">Union</span></span><span class="p">[</span><span class="n"><span title="int">int</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">=</span> <span class="s1">'e'</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="float">float</span></span>
 </span></code></pre></div>
 
     <div class="doc doc-contents first">
@@ -2897,16 +2897,16 @@ ln(2.718281828459045)  # e
 <div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">causaliq_core.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">rndsf</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="c1"># Basic rounding</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="n">rndsf</span><span class="p">(</span><span class="mf">1.23456789</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>  <span class="c1"># Returns &#39;1.235&#39;</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="n">rndsf</span><span class="p">(</span><span class="mf">1.23456789</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>  <span class="c1"># Returns '1.235'</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>
 </span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="c1"># Small numbers</span>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="n">rndsf</span><span class="p">(</span><span class="mf">0.000123</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>    <span class="c1"># Returns &#39;0.000123&#39;</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a><span class="n">rndsf</span><span class="p">(</span><span class="mf">0.000123</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>    <span class="c1"># Returns '0.000123'</span>
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>
 </span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="c1"># Large numbers  </span>
-</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="n">rndsf</span><span class="p">(</span><span class="mi">1234567</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>     <span class="c1"># Returns &#39;1230000.0&#39;</span>
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a><span class="n">rndsf</span><span class="p">(</span><span class="mi">1234567</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>     <span class="c1"># Returns '1230000.0'</span>
 </span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>
 </span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="c1"># Custom zero threshold</span>
-</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="n">rndsf</span><span class="p">(</span><span class="mf">0.0001</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="n">zero</span><span class="o">=</span><span class="mf">0.001</span><span class="p">)</span>  <span class="c1"># Returns &#39;0.0&#39;</span>
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a><span class="n">rndsf</span><span class="p">(</span><span class="mf">0.0001</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="n">zero</span><span class="o">=</span><span class="mf">0.001</span><span class="p">)</span>  <span class="c1"># Returns '0.0'</span>
 </span></code></pre></div>
 <h3 id="logarithm-calculations">Logarithm Calculations<a class="headerlink" href="#logarithm-calculations" title="Permanent link">&para;</a></h3>
 <div class="language-python highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">causaliq_core.utils</span><span class="w"> </span><span class="kn">import</span> <span class="n">ln</span>
@@ -2919,7 +2919,7 @@ ln(2.718281828459045)  # e
 </span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>
 </span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a><span class="c1"># Natural logarithm (default)</span>
 </span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a><span class="n">ln</span><span class="p">(</span><span class="mf">2.718281828459045</span><span class="p">)</span>  <span class="c1"># Returns 1.0</span>
-</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="n">ln</span><span class="p">(</span><span class="mf">2.718281828459045</span><span class="p">,</span> <span class="s1">&#39;e&#39;</span><span class="p">)</span>  <span class="c1"># Same as above</span>
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a><span class="n">ln</span><span class="p">(</span><span class="mf">2.718281828459045</span><span class="p">,</span> <span class="s1">'e'</span><span class="p">)</span>  <span class="c1"># Same as above</span>
 </span></code></pre></div>
 
 
@@ -3023,10 +3023,10 @@ ln(2.718281828459045)  # e
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

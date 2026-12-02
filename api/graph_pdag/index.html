@@ -19,7 +19,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -27,10 +27,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -1598,12 +1598,12 @@
   <a href="#causaliq_core.graph.pdag.PDAG-functions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Functions
+        Methods:
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Functions">
+    <nav class="md-nav" aria-label="Methods:">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -2894,12 +2894,12 @@
   <a href="#causaliq_core.graph.pdag.PDAG-functions" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Functions
+        Methods:
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Functions">
+    <nav class="md-nav" aria-label="Methods:">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -3098,10 +3098,10 @@
 <div class="language-python highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">causaliq_core.graph</span><span class="w"> </span><span class="kn">import</span> <span class="n">PDAG</span>
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="c1"># Create a PDAG</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="n">nodes</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;X&#39;</span><span class="p">,</span> <span class="s1">&#39;Y&#39;</span><span class="p">,</span> <span class="s1">&#39;Z&#39;</span><span class="p">]</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="n">nodes</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'X'</span><span class="p">,</span> <span class="s1">'Y'</span><span class="p">,</span> <span class="s1">'Z'</span><span class="p">]</span>
 </span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="n">edges</span> <span class="o">=</span> <span class="p">[</span>
-</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="p">(</span><span class="s1">&#39;X&#39;</span><span class="p">,</span> <span class="s1">&#39;-&gt;&#39;</span><span class="p">,</span> <span class="s1">&#39;Y&#39;</span><span class="p">),</span>    <span class="c1"># Directed edge (oriented)</span>
-</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="p">(</span><span class="s1">&#39;Y&#39;</span><span class="p">,</span> <span class="s1">&#39;--&#39;</span><span class="p">,</span> <span class="s1">&#39;Z&#39;</span><span class="p">),</span>    <span class="c1"># Undirected edge (unoriented)</span>
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="p">(</span><span class="s1">'X'</span><span class="p">,</span> <span class="s1">'-&gt;'</span><span class="p">,</span> <span class="s1">'Y'</span><span class="p">),</span>    <span class="c1"># Directed edge (oriented)</span>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>    <span class="p">(</span><span class="s1">'Y'</span><span class="p">,</span> <span class="s1">'--'</span><span class="p">,</span> <span class="s1">'Z'</span><span class="p">),</span>    <span class="c1"># Undirected edge (unoriented)</span>
 </span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="p">]</span>
 </span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="n">pdag</span> <span class="o">=</span> <span class="n">PDAG</span><span class="p">(</span><span class="n">nodes</span><span class="p">,</span> <span class="n">edges</span><span class="p">)</span>
 </span></code></pre></div>
@@ -3151,7 +3151,7 @@
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -3174,10 +3174,68 @@
 
     <div class="doc doc-contents ">
 
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            NotPDAGError (causaliq_core.graph.pdag.NotPDAGError)" href="#causaliq_core.graph.pdag.NotPDAGError" id="mermaid-link-causaliq_core.graph.pdag.NotPDAGError"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_core.graph.pdag.NotPDAGError">
+              flowchart TD
+              causaliq_core.graph.pdag.NotPDAGError[NotPDAGError]
+
+              
+
+              click causaliq_core.graph.pdag.NotPDAGError href "" "causaliq_core.graph.pdag.NotPDAGError"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_core.graph.pdag.NotPDAGError');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
+
 
         <p>Indicate graph is not a PDAG when one is expected.</p>
 
           
+
+
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Raised by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Graph</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#graph-pdag-module">Graph PDAG Module</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="#causaliq_core.graph.pdag-classes">Classes</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="#causaliq_core.graph.pdag.PDAG">PDAG</a>
+  </span>
+
+      </li>
+  </ul>
+
+  </div>
+
 
 
 
@@ -3204,10 +3262,38 @@
 
 
 <a href="#causaliq_core.graph.pdag.PDAG" class="headerlink" title="Permanent link">&para;</a></h4>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">PDAG</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="nodes (causaliq_core.graph.pdag.PDAG(nodes))" href="#causaliq_core.graph.pdag.PDAG(nodes)">nodes</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="edges (causaliq_core.graph.pdag.PDAG(edges))" href="#causaliq_core.graph.pdag.PDAG(edges)">edges</a></span><span class="p">:</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]])</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">PDAG</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="nodes (causaliq_core.graph.pdag.PDAG(nodes))" href="#causaliq_core.graph.pdag.PDAG(nodes)">nodes</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><a class="autorefs autorefs-internal" title="edges (causaliq_core.graph.pdag.PDAG(edges))" href="#causaliq_core.graph.pdag.PDAG(edges)">edges</a></span><span class="p">:</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]])</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
+
+            <div style="display: none">
+              <a class="autorefs autorefs-internal" title="            PDAG (causaliq_core.graph.pdag.PDAG)" href="#causaliq_core.graph.pdag.PDAG" id="mermaid-link-causaliq_core.graph.pdag.PDAG"></a>
+                  <a class="autorefs autorefs-internal" title="            SDG (causaliq_core.graph.sdg.SDG)" href="../graph_sdg/#causaliq_core.graph.sdg.SDG" id="mermaid-link-causaliq_core.graph.sdg.SDG"></a>
+            </div>
+            <pre class="mermaid"><code id="mermaid-diagram-causaliq_core.graph.pdag.PDAG">
+              flowchart TD
+              causaliq_core.graph.pdag.PDAG[PDAG]
+              causaliq_core.graph.sdg.SDG[SDG]
+
+                              causaliq_core.graph.sdg.SDG --> causaliq_core.graph.pdag.PDAG
+                
+
+
+              click causaliq_core.graph.pdag.PDAG href "" "causaliq_core.graph.pdag.PDAG"
+              click causaliq_core.graph.sdg.SDG href "" "causaliq_core.graph.sdg.SDG"
+            </code></pre>
+            <script>
+              var diagram = document.getElementById('mermaid-diagram-causaliq_core.graph.pdag.PDAG');
+              diagram.innerHTML = diagram.innerHTML.replace(/click ([\w.]+) href "" "\1"/g, function(match, nodeID, offset) {
+                try {
+                  const link = document.getElementById("mermaid-link-" + nodeID).href;
+                  return `click ${nodeID} href "${link}" "${nodeID}"`
+                } catch (e) {
+                  return '';
+                }
+              });
+            </script>
 
 
         <p>Partially directed acyclic graph (PDAG).</p>
@@ -3217,7 +3303,7 @@
     <ul>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_core.graph.pdag.PDAG(nodes)" class="doc doc-heading doc-heading-parameter">              <b><code>nodes</code></b>
-<a href="#causaliq_core.graph.pdag.PDAG(nodes)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.List">List</span>[<span title="str">str</span>]</code>)
+<a href="#causaliq_core.graph.pdag.PDAG(nodes)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="list">list</span>[<span title="str">str</span>]</code>)
           –
           <div class="doc-md-description">
             <p>Nodes present in the graph.</p>
@@ -3225,7 +3311,7 @@
         </li>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_core.graph.pdag.PDAG(edges)" class="doc doc-heading doc-heading-parameter">              <b><code>edges</code></b>
-<a href="#causaliq_core.graph.pdag.PDAG(edges)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.List">List</span>[<span title="typing.Tuple">Tuple</span>[<span title="str">str</span>, <span title="str">str</span>, <span title="str">str</span>]]</code>)
+<a href="#causaliq_core.graph.pdag.PDAG(edges)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="list">list</span>[<span title="tuple">tuple</span>[<span title="str">str</span>, <span title="str">str</span>, <span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>Edges which define the graph connections as list of tuples:
@@ -3239,7 +3325,7 @@
     <ul>
         <li class="doc-section-item field-body">
           <b><code><span title="causaliq_core.graph.pdag.PDAG.nodes">nodes</span></code></b>
-              (<code><span title="typing.List">List</span>[<span title="str">str</span>]</code>)
+              (<code><span title="list">list</span>[<span title="str">str</span>]</code>)
           –
           <div class="doc-md-description">
             <p>Graph nodes in alphabetical order.</p>
@@ -3247,7 +3333,7 @@
         </li>
         <li class="doc-section-item field-body">
           <b><code><span title="causaliq_core.graph.pdag.PDAG.edges">edges</span></code></b>
-              (<code><span title="typing.Dict">Dict</span>[<span title="typing.Tuple">Tuple</span>[<span title="str">str</span>, <span title="str">str</span>], <a class="autorefs autorefs-internal" title="            EdgeType (causaliq_core.graph.enums.EdgeType)" href="../graph/#causaliq_core.graph.EdgeType">EdgeType</a>]</code>)
+              (<code><span title="dict">dict</span>[<span title="tuple">tuple</span>[<span title="str">str</span>, <span title="str">str</span>], <a class="autorefs autorefs-internal" title="            EdgeType (causaliq_core.graph.enums.EdgeType)" href="../graph/#causaliq_core.graph.EdgeType">EdgeType</a>]</code>)
           –
           <div class="doc-md-description">
             <p>Graph edges {(node1, node2): EdgeType}.</p>
@@ -3263,7 +3349,7 @@
         </li>
         <li class="doc-section-item field-body">
           <b><code><span title="causaliq_core.graph.pdag.PDAG.parents">parents</span></code></b>
-              (<code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.List">List</span>[<span title="str">str</span>]]</code>)
+              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="list">list</span>[<span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>Parents of node {node: [parents]}.</p>
@@ -3303,7 +3389,7 @@
     <ul>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_core.graph.pdag.PDAG(nodes)" class="doc doc-heading doc-heading-parameter">              <b><code>nodes</code></b>
-<a href="#causaliq_core.graph.pdag.PDAG(nodes)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.List">List</span>[<span title="str">str</span>]</code>)
+<a href="#causaliq_core.graph.pdag.PDAG(nodes)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="list">list</span>[<span title="str">str</span>]</code>)
           –
           <div class="doc-md-description">
             <p>Nodes present in the graph.</p>
@@ -3311,7 +3397,7 @@
         </li>
         <li class="doc-section-item field-body">
 <h5 id="causaliq_core.graph.pdag.PDAG(edges)" class="doc doc-heading doc-heading-parameter">              <b><code>edges</code></b>
-<a href="#causaliq_core.graph.pdag.PDAG(edges)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="typing.List">List</span>[<span title="typing.Tuple">Tuple</span>[<span title="str">str</span>, <span title="str">str</span>, <span title="str">str</span>]]</code>)
+<a href="#causaliq_core.graph.pdag.PDAG(edges)" class="headerlink" title="Permanent link">&para;</a></h5>              (<code><span title="list">list</span>[<span title="tuple">tuple</span>[<span title="str">str</span>, <span title="str">str</span>, <span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>Edges which define the graph connections.</p>
@@ -3332,6 +3418,175 @@
     </ul>
 
           
+
+
+  <div class="doc doc-backlinks">
+        <b class="doc doc-backlink-type">Returned by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Graph</span>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_convert/#graph-conversion-functions">Graph Conversion Functions</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_convert/#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_convert/#causaliq_core.graph.convert-functions">Functions:</a>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_convert/#causaliq_core.graph.convert.dag_to_pdag">dag_to_pdag</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_convert/#causaliq_core.graph.convert.pdag_to_cpdag">pdag_to_cpdag</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>I/O</span>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_io_common/#common-io-functions">Common I/O Functions</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_io_common/#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_io_common/#causaliq_core.graph.io.common.read_graph">read_graph</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_io_graphml/#graphml-format-io">GraphML Format I/O</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_io_graphml/#causaliq_core.graph.io.graphml.read">read</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+        <b class="doc doc-backlink-type">Used by:</b>
+          <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>API Reference</span>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <span>Graph</span>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_convert/#graph-conversion-functions">Graph Conversion Functions</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_convert/#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_convert/#causaliq_core.graph.convert-functions">Functions:</a>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_convert/#causaliq_core.graph.convert.extend_pdag">extend_pdag</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_convert/#causaliq_core.graph.convert.is_cpdag">is_cpdag</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_convert/#causaliq_core.graph.convert.pdag_to_cpdag">pdag_to_cpdag</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <span>I/O</span>
+  </span>
+
+            <ul class="doc doc-backlink-list">
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_io_common/#common-io-functions">Common I/O Functions</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_io_common/#reference">Reference</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_io_common/#causaliq_core.graph.io.common.write_graph">write_graph</a>
+  </span>
+
+      </li>
+      <li class="doc doc-backlink">
+            <span class="doc doc-backlink-crumb">
+      <a href="../graph_io_graphml/#graphml-format-io">GraphML Format I/O</a>
+  </span>
+
+            <span class="doc doc-backlink-crumb last">
+      <a href="../graph_io_graphml/#causaliq_core.graph.io.graphml.write">write</a>
+  </span>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+      </li>
+  </ul>
+
+  </div>
+
 
 
 
@@ -3453,7 +3708,7 @@
 
 
 
-  <div class="doc doc-children">
+<div class="doc doc-children">
 
 
 
@@ -3462,7 +3717,7 @@
 
 
 
-<h5 id="causaliq_core.graph.pdag.PDAG-functions">Functions<a href="#causaliq_core.graph.pdag.PDAG-functions" class="headerlink" title="Permanent link">&para;</a></h5>
+<h5 id="causaliq_core.graph.pdag.PDAG-functions">Methods:<a href="#causaliq_core.graph.pdag.PDAG-functions" class="headerlink" title="Permanent link">&para;</a></h5>
 
 <div class="doc doc-object doc-function">
 
@@ -3472,7 +3727,7 @@
 
 
 <a href="#causaliq_core.graph.pdag.PDAG.edge_reversible" class="headerlink" title="Permanent link">&para;</a></h6>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">edge_reversible</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="edge (causaliq_core.graph.pdag.PDAG.edge_reversible(edge))" href="#causaliq_core.graph.pdag.PDAG.edge_reversible(edge)">edge</a></span><span class="p">:</span> <span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><span title="bool">bool</span></span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">edge_reversible</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="edge (causaliq_core.graph.pdag.PDAG.edge_reversible(edge))" href="#causaliq_core.graph.pdag.PDAG.edge_reversible(edge)">edge</a></span><span class="p">:</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n"><span title="bool">bool</span></span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3484,7 +3739,7 @@
     <ul>
         <li class="doc-section-item field-body">
 <h7 id="causaliq_core.graph.pdag.PDAG.edge_reversible(edge)" class="doc doc-heading doc-heading-parameter">              <b><code>edge</code></b>
-<a href="#causaliq_core.graph.pdag.PDAG.edge_reversible(edge)" class="headerlink" title="Permanent link">&para;</a></h7>              (<code><span title="typing.Tuple">Tuple</span>[<span title="str">str</span>, <span title="str">str</span>]</code>)
+<a href="#causaliq_core.graph.pdag.PDAG.edge_reversible(edge)" class="headerlink" title="Permanent link">&para;</a></h7>              (<code><span title="tuple">tuple</span>[<span title="str">str</span>, <span title="str">str</span>]</code>)
           –
           <div class="doc-md-description">
             <p>Edge to examine, (node1, node2).</p>
@@ -3530,7 +3785,7 @@
 
 
 <a href="#causaliq_core.graph.pdag.PDAG.rename" class="headerlink" title="Permanent link">&para;</a></h6>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">rename</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="name_map (causaliq_core.graph.pdag.PDAG.rename(name_map))" href="#causaliq_core.graph.pdag.PDAG.rename(name_map)">name_map</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">rename</span><span class="p">(</span><span class="n"><a class="autorefs autorefs-internal" title="name_map (causaliq_core.graph.pdag.PDAG.rename(name_map))" href="#causaliq_core.graph.pdag.PDAG.rename(name_map)">name_map</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">])</span> <span class="o">-&gt;</span> <span class="kc">None</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3542,7 +3797,7 @@
     <ul>
         <li class="doc-section-item field-body">
 <h7 id="causaliq_core.graph.pdag.PDAG.rename(name_map)" class="doc doc-heading doc-heading-parameter">              <b><code>name_map</code></b>
-<a href="#causaliq_core.graph.pdag.PDAG.rename(name_map)" class="headerlink" title="Permanent link">&para;</a></h7>              (<code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="str">str</span>]</code>)
+<a href="#causaliq_core.graph.pdag.PDAG.rename(name_map)" class="headerlink" title="Permanent link">&para;</a></h7>              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="str">str</span>]</code>)
           –
           <div class="doc-md-description">
             <p>Name mapping {name: new name}. Must have mapping for
@@ -3589,10 +3844,10 @@ every node.</p>
 
 <a href="#causaliq_core.graph.pdag.PDAG.partial_order" class="headerlink" title="Permanent link">&para;</a></h6>
 <div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">partial_order</span><span class="p">(</span>
-</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="parents (causaliq_core.graph.pdag.PDAG.partial_order(parents))" href="#causaliq_core.graph.pdag.PDAG.partial_order(parents)">parents</a></span><span class="p">:</span> <span class="n"><span title="typing.Dict">Dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]],</span>
-</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><a class="autorefs autorefs-internal" title="nodes (causaliq_core.graph.pdag.PDAG.partial_order(nodes))" href="#causaliq_core.graph.pdag.PDAG.partial_order(nodes)">nodes</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Union">Union</span></span><span class="p">[</span><span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><span title="typing.Set">Set</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><a class="autorefs autorefs-internal" title="new_arc (causaliq_core.graph.pdag.PDAG.partial_order(new_arc))" href="#causaliq_core.graph.pdag.PDAG.partial_order(new_arc)">new_arc</a></span><span class="p">:</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
-</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.Optional">Optional</span></span><span class="p">[</span><span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Set">Set</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]]</span>
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>    <span class="n"><a class="autorefs autorefs-internal" title="parents (causaliq_core.graph.pdag.PDAG.partial_order(parents))" href="#causaliq_core.graph.pdag.PDAG.partial_order(parents)">parents</a></span><span class="p">:</span> <span class="n"><span title="dict">dict</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]],</span>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>    <span class="n"><a class="autorefs autorefs-internal" title="nodes (causaliq_core.graph.pdag.PDAG.partial_order(nodes))" href="#causaliq_core.graph.pdag.PDAG.partial_order(nodes)">nodes</a></span><span class="p">:</span> <span class="n"><span title="typing.Union">Union</span></span><span class="p">[</span><span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><span title="typing.Set">Set</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>    <span class="n"><a class="autorefs autorefs-internal" title="new_arc (causaliq_core.graph.pdag.PDAG.partial_order(new_arc))" href="#causaliq_core.graph.pdag.PDAG.partial_order(new_arc)">new_arc</a></span><span class="p">:</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">]</span> <span class="o">|</span> <span class="kc">None</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="p">)</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="typing.Set">Set</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]</span> <span class="o">|</span> <span class="kc">None</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3606,7 +3861,7 @@ graph.</p>
     <ul>
         <li class="doc-section-item field-body">
 <h7 id="causaliq_core.graph.pdag.PDAG.partial_order(parents)" class="doc doc-heading doc-heading-parameter">              <b><code>parents</code></b>
-<a href="#causaliq_core.graph.pdag.PDAG.partial_order(parents)" class="headerlink" title="Permanent link">&para;</a></h7>              (<code><span title="typing.Dict">Dict</span>[<span title="str">str</span>, <span title="typing.List">List</span>[<span title="str">str</span>]]</code>)
+<a href="#causaliq_core.graph.pdag.PDAG.partial_order(parents)" class="headerlink" title="Permanent link">&para;</a></h7>              (<code><span title="dict">dict</span>[<span title="str">str</span>, <span title="list">list</span>[<span title="str">str</span>]]</code>)
           –
           <div class="doc-md-description">
             <p>Parents of each node {node: [parents]}.</p>
@@ -3614,7 +3869,7 @@ graph.</p>
         </li>
         <li class="doc-section-item field-body">
 <h7 id="causaliq_core.graph.pdag.PDAG.partial_order(nodes)" class="doc doc-heading doc-heading-parameter">              <b><code>nodes</code></b>
-<a href="#causaliq_core.graph.pdag.PDAG.partial_order(nodes)" class="headerlink" title="Permanent link">&para;</a></h7>              (<code><span title="typing.Optional">Optional</span>[<span title="typing.Union">Union</span>[<span title="typing.List">List</span>[<span title="str">str</span>], <span title="typing.Set">Set</span>[<span title="str">str</span>]]]</code>, default:
+<a href="#causaliq_core.graph.pdag.PDAG.partial_order(nodes)" class="headerlink" title="Permanent link">&para;</a></h7>              (<code><span title="typing.Union">Union</span>[<span title="list">list</span>[<span title="str">str</span>], <span title="typing.Set">Set</span>[<span title="str">str</span>]] | None</code>, default:
                   <code>None</code>
 )
           –
@@ -3625,7 +3880,7 @@ for use if parents argument doesn't include them already.</p>
         </li>
         <li class="doc-section-item field-body">
 <h7 id="causaliq_core.graph.pdag.PDAG.partial_order(new_arc)" class="doc doc-heading doc-heading-parameter">              <b><code>new_arc</code></b>
-<a href="#causaliq_core.graph.pdag.PDAG.partial_order(new_arc)" class="headerlink" title="Permanent link">&para;</a></h7>              (<code><span title="typing.Optional">Optional</span>[<span title="typing.Tuple">Tuple</span>[<span title="str">str</span>, <span title="str">str</span>]]</code>, default:
+<a href="#causaliq_core.graph.pdag.PDAG.partial_order(new_arc)" class="headerlink" title="Permanent link">&para;</a></h7>              (<code><span title="tuple">tuple</span>[<span title="str">str</span>, <span title="str">str</span>] | None</code>, default:
                   <code>None</code>
 )
           –
@@ -3643,14 +3898,14 @@ cycle.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.Optional">Optional</span>[<span title="typing.List">List</span>[<span title="typing.Set">Set</span>[<span title="str">str</span>]]]</code>
+              <code><span title="list">list</span>[<span title="typing.Set">Set</span>[<span title="str">str</span>]] | None</code>
           –
           <div class="doc-md-description">
             <p>Nodes in a partial topological order as list of sets or None if</p>
           </div>
         </li>
         <li class="doc-section-item field-body">
-              <code><span title="typing.Optional">Optional</span>[<span title="typing.List">List</span>[<span title="typing.Set">Set</span>[<span title="str">str</span>]]]</code>
+              <code><span title="list">list</span>[<span title="typing.Set">Set</span>[<span title="str">str</span>]] | None</code>
           –
           <div class="doc-md-description">
             <p>there is no ordering which means the graph is cyclic.</p>
@@ -3738,7 +3993,7 @@ cycle.</p>
 
 
 <a href="#causaliq_core.graph.pdag.PDAG.undirected_trees" class="headerlink" title="Permanent link">&para;</a></h6>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">undirected_trees</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.Set">Set</span></span><span class="p">[</span><span class="n"><span title="typing.Union">Union</span></span><span class="p">[</span><span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><span title="typing.Tuple">Tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="kc">None</span><span class="p">]]]]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">undirected_trees</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="typing.Set">Set</span></span><span class="p">[</span><span class="n"><span title="typing.Union">Union</span></span><span class="p">[</span><span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="n"><span title="str">str</span></span><span class="p">],</span> <span class="n"><span title="tuple">tuple</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">,</span> <span class="kc">None</span><span class="p">]]]]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3749,14 +4004,14 @@ cycle.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.List">List</span>[<span title="typing.Set">Set</span>[<span title="typing.Union">Union</span>[<span title="typing.Tuple">Tuple</span>[<span title="str">str</span>, <span title="str">str</span>], <span title="typing.Tuple">Tuple</span>[<span title="str">str</span>, None]]]]</code>
+              <code><span title="list">list</span>[<span title="typing.Set">Set</span>[<span title="typing.Union">Union</span>[<span title="tuple">tuple</span>[<span title="str">str</span>, <span title="str">str</span>], <span title="tuple">tuple</span>[<span title="str">str</span>, None]]]]</code>
           –
           <div class="doc-md-description">
             <p>List of trees, each tree a set of tuples representing edges in tree</p>
           </div>
         </li>
         <li class="doc-section-item field-body">
-              <code><span title="typing.List">List</span>[<span title="typing.Set">Set</span>[<span title="typing.Union">Union</span>[<span title="typing.Tuple">Tuple</span>[<span title="str">str</span>, <span title="str">str</span>], <span title="typing.Tuple">Tuple</span>[<span title="str">str</span>, None]]]]</code>
+              <code><span title="list">list</span>[<span title="typing.Set">Set</span>[<span title="typing.Union">Union</span>[<span title="tuple">tuple</span>[<span title="str">str</span>, <span title="str">str</span>], <span title="tuple">tuple</span>[<span title="str">str</span>, None]]]]</code>
           –
           <div class="doc-md-description">
             <p>(n1, n2) or a single isolated node (n1, None).</p>
@@ -3778,7 +4033,7 @@ cycle.</p>
 
 
 <a href="#causaliq_core.graph.pdag.PDAG.components" class="headerlink" title="Permanent link">&para;</a></h6>
-<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">components</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="typing.List">List</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]</span>
+<div class="language-python doc-signature highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nf">components</span><span class="p">()</span> <span class="o">-&gt;</span> <span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="list">list</span></span><span class="p">[</span><span class="n"><span title="str">str</span></span><span class="p">]]</span>
 </span></code></pre></div>
 
     <div class="doc doc-contents ">
@@ -3792,7 +4047,7 @@ component.</p>
 <p><span class="doc-section-title">Returns:</span></p>
     <ul>
         <li class="doc-section-item field-body">
-              <code><span title="typing.List">List</span>[<span title="typing.List">List</span>[<span title="str">str</span>]]</code>
+              <code><span title="list">list</span>[<span title="list">list</span>[<span title="str">str</span>]]</code>
           –
           <div class="doc-md-description">
             <p>List of lists, each a list of sorted nodes in component.</p>
@@ -4191,10 +4446,10 @@ component.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.expand", "navigation.top", "navigation.footer", "search.highlight", "search.share", "content.code.copy", "content.tabs.link"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
