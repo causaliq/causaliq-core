@@ -156,6 +156,30 @@ def test_get_token_returns_none_for_invalid() -> None:
         assert result is None
 
 
+# Test that a writer waits for a lock rather than failing at once.
+def test_busy_timeout_is_configured() -> None:
+    from causaliq_core.cache.token_cache import BUSY_TIMEOUT_MS
+
+    with TokenCache(":memory:") as cache:
+        row = cache.conn.execute("PRAGMA busy_timeout").fetchone()
+
+    assert row[0] == BUSY_TIMEOUT_MS
+
+
+# Test a token another writer stored keeps its id and is not duplicated.
+def test_get_or_create_token_accepts_row_from_another_writer() -> None:
+    with TokenCache(":memory:") as cache:
+        first = cache.get_or_create_token("shared")
+
+        # A second connection loads its dictionary before the token exists
+        cache._token_to_id.clear()
+        cache._id_to_token.clear()
+
+        assert cache.get_or_create_token("shared") == first
+        assert cache.token_count() == 1
+        assert cache.get_token(first) == "shared"
+
+
 # ============================================================================
 # Entry operations tests (raw bytes)
 # ============================================================================

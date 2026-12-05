@@ -5,6 +5,23 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Fixed
+
+- **Concurrent writers of one cache** - `TokenCache.get_or_create_token` adds
+  a token only when it is absent (`ON CONFLICT … DO NOTHING`) and reads its id
+  back, so a second process or job whose dictionary was loaded before the
+  token existed no longer fails on the unique index. Writers wait for a lock
+  another connection holds (`PRAGMA busy_timeout`, 5 s) instead of failing,
+  and opening a new cache file retries the switch to write-ahead logging,
+  which SQLite reports as `database is locked` without applying that timeout
+- **Documentation build** - the `docs` extra pins `mkdocstrings==1.0.8` and
+  `mkdocstrings-python==2.0.11` for Python 3.11 and later. `mkdocstrings`
+  0.30.1 failed to render any page because `pymdown-extensions`, which
+  `mkdocs-material` pulls in, now requires the Markdown instance in the
+  highlighter.
+
 ## [0.8.0 R and Java Integration] - 2026-11-30
 
 ### Added

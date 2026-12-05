@@ -14,10 +14,20 @@ import sqlite3
 from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
+from time import sleep
 from typing import TYPE_CHECKING, Any, Iterator
 
 if TYPE_CHECKING:  # pragma: no cover
     from causaliq_core.cache.compressors.base import Compressor
+
+BUSY_TIMEOUT_MS = 5000
+"""Milliseconds a writer waits for a lock another connection holds."""
+
+_WAL_ATTEMPTS = 5
+"""Attempts made to move a new cache file into write-ahead logging."""
+
+_WAL_RETRY_SECONDS = 0.05
+"""Pause between write-ahead logging attempts."""
 
 
 class TokenCache:
@@ -110,10 +120,13 @@ class TokenCache:
             self.db_path,
             check_same_thread=False,  # Allow multi-threaded access
         )
-        # Enable foreign keys and WAL mode for better concurrency
+        # A writer waits for a lock another job or process holds rather
+        # than failing at once; the journal switch bypasses that handler,
+        # so it retries on its own.
+        self._conn.execute("PRAGMA busy_timeout = %d" % BUSY_TIMEOUT_MS)
         self._conn.execute("PRAGMA foreign_keys = ON")
         if not self.is_memory:  # pragma: no cover
-            self._conn.execute("PRAGMA journal_mode = WAL")
+            _enable_wal(self._conn)
 
         self._init_schema()
         return self
@@ -265,6 +278,11 @@ class TokenCache:
         IDs. The token dictionary grows dynamically as new tokens are
         encountered.
 
+        Another job or process may have stored the token since this
+        connection loaded its dictionary, so the token is added only when
+        it is absent and its id is then read back. The same token
+        therefore resolves to one id for every writer of the cache.
+
         Args:
             token: The string token to look up or create.
 
@@ -275,13 +293,19 @@ class TokenCache:
         if token in self._token_to_id:
             return self._token_to_id[token]
 
-        # Slow path: insert into database
-        cursor = self.conn.execute(
-            "INSERT INTO tokens (token) VALUES (?) RETURNING id",
+        # Slow path: add the token unless another writer already has it
+        self.conn.execute(
+            "INSERT INTO tokens (token) VALUES (?) "
+            "ON CONFLICT(token) DO NOTHING",
             (token,),
         )
-        token_id: int = cursor.fetchone()[0]
         self.conn.commit()
+        row = self.conn.execute(
+            "SELECT id FROM tokens WHERE token = ?", (token,)
+        ).fetchone()
+        if row is None:  # pragma: no cover - the insert guarantees a row
+            raise RuntimeError(f"token '{token}' is missing after insert")
+        token_id = int(row[0])
 
         # Update in-memory cache
         self._token_to_id[token] = token_id
@@ -800,3 +824,48 @@ class TokenCache:
                 count += 1
 
         return count
+
+
+def _enable_wal(conn: sqlite3.Connection) -> None:  # pragma: no cover
+    """Move a file-backed cache into write-ahead logging.
+
+    The statement takes the database exclusively, and SQLite answers
+    'database is locked' for it without applying the busy timeout while
+    another connection is using the file. A cache another job or process
+    has just moved into WAL is therefore accepted as it is, and a
+    contended open is retried briefly before the failure is reported.
+
+    Args:
+        conn: Open connection to a file-backed cache.
+
+    Raises:
+        sqlite3.OperationalError: If every attempt found the file locked
+            and it is therefore not in write-ahead logging.
+    """
+    for attempt in range(_WAL_ATTEMPTS):
+        try:
+            conn.execute("PRAGMA journal_mode = WAL")
+            return
+        except sqlite3.OperationalError:
+            if _is_wal(conn):
+                return
+            if attempt + 1 >= _WAL_ATTEMPTS:
+                raise
+            sleep(_WAL_RETRY_SECONDS)
+
+
+def _is_wal(conn: sqlite3.Connection) -> bool:  # pragma: no cover
+    """Return True when a cache is already in write-ahead logging.
+
+    Args:
+        conn: Open connection to a cache.
+
+    Returns:
+        True when the journal mode is WAL, False when it is not or when
+        the mode cannot be read because the file is locked.
+    """
+    try:
+        row = conn.execute("PRAGMA journal_mode").fetchone()
+    except sqlite3.OperationalError:
+        return False
+    return bool(row) and str(row[0]).lower() == "wal"
