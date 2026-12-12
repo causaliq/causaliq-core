@@ -842,16 +842,32 @@ def _enable_wal(conn: sqlite3.Connection) -> None:  # pragma: no cover
         sqlite3.OperationalError: If every attempt found the file locked
             and it is therefore not in write-ahead logging.
     """
+    error: sqlite3.OperationalError | None = None
     for attempt in range(_WAL_ATTEMPTS):
-        try:
-            conn.execute("PRAGMA journal_mode = WAL")
+        error = _switch_journal_to_wal(conn)
+        if error is None or _is_wal(conn):
             return
-        except sqlite3.OperationalError:
-            if _is_wal(conn):
-                return
-            if attempt + 1 >= _WAL_ATTEMPTS:
-                raise
-            sleep(_WAL_RETRY_SECONDS)
+        if attempt + 1 >= _WAL_ATTEMPTS:
+            raise error
+        sleep(_WAL_RETRY_SECONDS)
+
+
+def _switch_journal_to_wal(  # pragma: no cover
+    conn: sqlite3.Connection,
+) -> sqlite3.OperationalError | None:
+    """Switch a cache's journal to WAL, returning the lock error if any.
+
+    Args:
+        conn: Open connection to a file-backed cache.
+
+    Returns:
+        The error SQLite reported, or None when the switch succeeded.
+    """
+    try:
+        conn.execute("PRAGMA journal_mode = WAL")
+    except sqlite3.OperationalError as locked:
+        return locked
+    return None
 
 
 def _is_wal(conn: sqlite3.Connection) -> bool:  # pragma: no cover

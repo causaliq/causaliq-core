@@ -6,18 +6,23 @@ entries and exported as ``_meta.json``. The envelope separates:
 - ``provenance``: who produced the entry, when, and in what environment;
 - ``parameters``: the effective parameters used by the action;
 - ``result``: what the action produced;
+- ``volatile``: values about how the execution went, never a property of
+  the result: an action-measured clock, a run identifier, a resource
+  figure. The block is additive and defaults to ``{}``, so an entry
+  written before it existed reads back unchanged;
 - ``history``: metadata inherited from earlier actions.
 
-Actions return an :class:`ActionMetadata` mapping holding ``parameters`` and
-``result``. The framework adds the provenance and history blocks, so the
-envelope is constructed in one place.
+Actions return an :class:`ActionMetadata` mapping holding ``parameters``,
+``result`` and (when they measure their own execution) ``volatile``. The
+framework adds the provenance and history blocks, so the envelope is
+constructed in one place.
 
 See ``docs/architecture/metadata_structure.md`` in ``causaliq-workflow``.
 """
 
 from __future__ import annotations
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Any, TypedDict
 
 __all__ = [
@@ -36,7 +41,9 @@ __all__ = [
 SCHEMA_VERSION = 2
 """Version of the metadata envelope written by this package."""
 
-RESERVED_KEYS = frozenset({"provenance", "parameters", "result", "history"})
+RESERVED_KEYS = frozenset(
+    {"provenance", "parameters", "result", "volatile", "history"}
+)
 """Keys reserved at the top level of the metadata envelope."""
 
 PROVENANCE_KEYS = (
@@ -58,7 +65,13 @@ class MetadataError(ValueError):
 
 
 class ActionMetadata(TypedDict):
-    """Metadata returned by an action: effective parameters and results."""
+    """Metadata returned by an action: effective parameters and results.
+
+    An action that measures its own execution also returns a ``volatile``
+    block, which the framework stores without treating it as a result.
+    The block is not declared here because a declared key is a required
+    one, and most providers never need it.
+    """
 
     parameters: dict[str, Any]
     result: dict[str, Any]
@@ -66,19 +79,23 @@ class ActionMetadata(TypedDict):
 
 @dataclass(frozen=True)
 class MetadataParts:
-    """The four blocks of a version 2 metadata envelope.
+    """The five blocks of a version 2 metadata envelope.
 
     Attributes:
         provenance: Who produced the entry, when and in what environment.
         parameters: Effective parameters used by the action.
         result: Values produced by the action.
         history: Metadata inherited from earlier actions.
+        volatile: How the execution went, which is never part of the
+            result. Appended last with a default so earlier positional
+            construction of the four original blocks still works.
     """
 
     provenance: dict[str, Any]
     parameters: dict[str, Any]
     result: dict[str, Any]
     history: dict[str, Any]
+    volatile: dict[str, Any] = field(default_factory=dict)
 
 
 def build_metadata(
@@ -93,6 +110,7 @@ def build_metadata(
     elapsed: float | None = None,
     environment: dict[str, Any] | None = None,
     history: dict[str, Any] | None = None,
+    volatile: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Build a version 2 metadata envelope.
 
@@ -108,10 +126,12 @@ def build_metadata(
         environment: Environment information from
             :func:`causaliq_core.utils.environment`.
         history: Metadata inherited from earlier actions.
+        volatile: Values about how the execution went, which are stored
+            but are not a property of the result.
 
     Returns:
-        Metadata envelope with ``provenance``, ``parameters``, ``result`` and
-        ``history`` blocks.
+        Metadata envelope with ``provenance``, ``parameters``, ``result``,
+        ``volatile`` and ``history`` blocks.
 
     Raises:
         MetadataError: If a required name is empty or a block is not a
@@ -122,6 +142,7 @@ def build_metadata(
     _require_block(parameters, "parameters")
     _require_block(result, "result")
     _require_block(history, "history", optional=True)
+    _require_block(volatile, "volatile", optional=True)
     return {
         "provenance": _build_provenance(
             provider=provider,
@@ -134,6 +155,7 @@ def build_metadata(
         ),
         "parameters": dict(parameters),
         "result": dict(result),
+        "volatile": dict(volatile or {}),
         "history": dict(history or {}),
     }
 
@@ -298,7 +320,7 @@ def _normalise_v2(metadata: dict[str, Any]) -> dict[str, Any]:
         metadata: Version 2 metadata, potentially missing optional blocks.
 
     Returns:
-        Metadata with all four blocks and every provenance key present.
+        Metadata with all five blocks and every provenance key present.
     """
     raw_provenance = metadata.get("provenance") or {}
     provenance = {key: raw_provenance.get(key) for key in PROVENANCE_KEYS}
@@ -306,6 +328,7 @@ def _normalise_v2(metadata: dict[str, Any]) -> dict[str, Any]:
         "provenance": provenance,
         "parameters": dict(metadata.get("parameters") or {}),
         "result": dict(metadata.get("result") or {}),
+        "volatile": dict(metadata.get("volatile") or {}),
         "history": dict(metadata.get("history") or {}),
     }
 
@@ -368,12 +391,13 @@ def _empty_envelope() -> dict[str, Any]:
         "provenance": provenance,
         "parameters": {},
         "result": {},
+        "volatile": {},
         "history": {},
     }
 
 
 def split_metadata(metadata: dict[str, Any]) -> MetadataParts:
-    """Return the four blocks of an envelope, normalising legacy data.
+    """Return the five blocks of an envelope, normalising legacy data.
 
     Args:
         metadata: Metadata stored with an entry.
@@ -390,4 +414,5 @@ def split_metadata(metadata: dict[str, Any]) -> MetadataParts:
         parameters=envelope["parameters"],
         result=envelope["result"],
         history=envelope["history"],
+        volatile=envelope["volatile"],
     )

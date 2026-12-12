@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **The `volatile` metadata block** - schema version 2 gains a fifth,
+  optional block for values about how an execution went rather than what
+  it produced: an action-measured clock, a run identifier, a resource
+  figure. `build_metadata(volatile=...)` accepts it, `split_metadata`
+  returns it as `MetadataParts.volatile`, and it is written as `{}` when
+  no one declares it, so an envelope written before the block existed
+  reads back unchanged. No schema version bump. A comparison can then
+  ignore the block wholesale instead of carrying a list of field names.
+  `ActionMetadata` is unchanged, because a declared `TypedDict` key is a
+  required one and most providers never need the block.
+
 ### Fixed
 
 - **Concurrent writers of one cache** - `TokenCache.get_or_create_token` adds

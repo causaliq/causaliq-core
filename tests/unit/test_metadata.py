@@ -19,12 +19,13 @@ def test_schema_version_is_two():
     assert SCHEMA_VERSION == 2
 
 
-# Reserved keys name the four envelope blocks
+# Reserved keys name the five envelope blocks
 def test_reserved_keys_cover_envelope_blocks():
     assert RESERVED_KEYS == {
         "provenance",
         "parameters",
         "result",
+        "volatile",
         "history",
     }
 
@@ -107,6 +108,39 @@ def test_build_metadata_copies_environment():
     assert metadata["provenance"]["environment"] == {"python": "3.12.4"}
 
 
+# Build stores an action's volatile block outside the result
+def test_build_metadata_carries_volatile_block():
+    metadata = build_metadata(
+        "provider",
+        "action",
+        {},
+        {"status": "ok"},
+        volatile={"timestamp": "2026-12-09T10:00:00+00:00"},
+    )
+    assert metadata["volatile"] == {"timestamp": "2026-12-09T10:00:00+00:00"}
+    assert "timestamp" not in metadata["result"]
+
+
+# Build writes an empty volatile block when the action declares none
+def test_build_metadata_defaults_volatile_to_empty():
+    metadata = build_metadata("provider", "action", {}, {})
+    assert metadata["volatile"] == {}
+
+
+# Build copies the volatile mapping rather than aliasing it
+def test_build_metadata_copies_volatile():
+    volatile = {"elapsed": 1.0}
+    metadata = build_metadata("provider", "action", {}, {}, volatile=volatile)
+    volatile["elapsed"] = 2.0
+    assert metadata["volatile"] == {"elapsed": 1.0}
+
+
+# Build rejects a volatile block that is not a mapping
+def test_build_metadata_rejects_non_mapping_volatile():
+    with pytest.raises(MetadataError):
+        build_metadata("provider", "action", {}, {}, volatile=[])
+
+
 # Build rejects an empty provider name
 @pytest.mark.parametrize("provider", ["", "   ", None])
 def test_build_metadata_rejects_empty_provider(provider):
@@ -158,6 +192,20 @@ def test_normalise_metadata_completes_v2():
     assert metadata["result"] == {}
     assert metadata["history"] == {}
     assert metadata["provenance"]["action"] is None
+
+
+# Normalising version 2 fills a missing volatile block
+def test_normalise_metadata_fills_volatile():
+    metadata = normalise_metadata({"provenance": {"provider": "p"}})
+    assert metadata["volatile"] == {}
+
+
+# Normalising version 2 preserves a declared volatile block
+def test_normalise_metadata_preserves_volatile():
+    metadata = normalise_metadata(
+        {"provenance": {"provider": "p"}, "volatile": {"run_id": "abc"}}
+    )
+    assert metadata["volatile"] == {"run_id": "abc"}
 
 
 # Normalising version 2 accepts an empty provenance block
@@ -279,3 +327,18 @@ def test_split_metadata_normalises_legacy():
     parts = split_metadata({"provider": {"action": {"status": "ok"}}})
     assert parts.result == {"status": "ok"}
     assert parts.provenance["action"] == "action"
+
+
+# Splitting returns the volatile block
+def test_split_metadata_returns_volatile():
+    metadata = build_metadata(
+        "provider", "action", {}, {}, volatile={"run_id": "abc"}
+    )
+    parts = split_metadata(metadata)
+    assert parts.volatile == {"run_id": "abc"}
+
+
+# Splitting a legacy entry leaves the volatile block empty
+def test_split_metadata_defaults_volatile_for_legacy():
+    parts = split_metadata({"provider": {"action": {"status": "ok"}}})
+    assert parts.volatile == {}

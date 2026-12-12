@@ -3,9 +3,13 @@
 Tests use in-memory SQLite only (no filesystem access).
 """
 
+import sqlite3
+from typing import Any
+
 import pytest
 
-from causaliq_core.cache import TokenCache
+from causaliq_core.cache import TokenCache, token_cache
+from causaliq_core.cache.token_cache import _enable_wal
 
 # ============================================================================
 # Schema and initialisation tests
@@ -517,3 +521,67 @@ def test_get_data_with_metadata_raises_without_compressor() -> None:
         # get_data_with_metadata should raise without compressor
         with pytest.raises(RuntimeError, match="No compressor set"):
             cache.get_data_with_metadata("h1")
+
+
+# ============================================================================
+# Write-ahead logging retry tests
+# ============================================================================
+
+
+class _LockedCache:
+    """A connection whose journal-mode switch stays locked for a while."""
+
+    def __init__(self, locked: int, journal: str = "delete") -> None:
+        self.locked = locked
+        self.journal = journal
+        self.attempts = 0
+
+    def execute(self, statement: str) -> "_LockedCache":
+        """Answer a pragma, raising while the switch is still locked."""
+        if "journal_mode = WAL" in statement:
+            self.attempts += 1
+            if self.attempts <= self.locked:
+                raise sqlite3.OperationalError("database is locked")
+            self.journal = "wal"
+            return self
+        return self
+
+    def fetchone(self) -> tuple[str]:
+        """Return the current journal mode."""
+        return (self.journal,)
+
+
+# Test that a locked open is retried until the switch succeeds.
+def test_enable_wal_retries_a_locked_cache(monkeypatch: Any) -> None:
+    monkeypatch.setattr(token_cache, "sleep", lambda seconds: None)
+    conn: Any = _LockedCache(locked=2)
+
+    _enable_wal(conn)
+
+    assert conn.attempts == 3
+    assert conn.journal == "wal"
+
+
+# Test that a cache another writer moved into WAL is accepted at once.
+def test_enable_wal_accepts_a_cache_moved_elsewhere(
+    monkeypatch: Any,
+) -> None:
+    monkeypatch.setattr(token_cache, "sleep", lambda seconds: None)
+    conn: Any = _LockedCache(locked=5, journal="wal")
+
+    _enable_wal(conn)
+
+    assert conn.attempts == 1
+
+
+# Test that every attempt failing re-raises the lock error.
+def test_enable_wal_raises_when_every_attempt_is_locked(
+    monkeypatch: Any,
+) -> None:
+    monkeypatch.setattr(token_cache, "sleep", lambda seconds: None)
+    conn: Any = _LockedCache(locked=99)
+
+    with pytest.raises(sqlite3.OperationalError, match="locked"):
+        _enable_wal(conn)
+
+    assert conn.attempts == token_cache._WAL_ATTEMPTS
