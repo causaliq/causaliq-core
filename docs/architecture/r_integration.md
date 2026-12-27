@@ -90,8 +90,9 @@ raise do so explicitly.
 - `--vanilla` disables R's `.Rprofile` and `.Rhistory` so results are
   reproducible regardless of the user's R configuration.
 - `RNotAvailableError` is raised when `_find_rscript()` returns `None`.
-- `RRuntimeError` is raised on non-zero exit, with stderr included in the
-  message.
+- `RRuntimeError` is raised on non-zero exit, with the exit code and a bounded
+  tail of the captured output in the message (see
+  [Error Handling](#error-handling)).
 
 ## Data Exchange
 
@@ -178,6 +179,29 @@ RRuntimeError             # R process exited with non-zero code
 All three inherit from Python's built-in `Exception`. Callers that want to
 handle R absence gracefully should use `is_r_available()` or
 `is_r_package_available()` as guards rather than catching exceptions.
+
+### Native crash diagnostics
+
+A process killed by a native exception prints nothing, so a failed
+`Rscript` run is reported by its exit code as well as by its output. The
+`RRuntimeError` message always names the return code and adds the tail of
+whichever captured stream has content, truncated to 2000 characters:
+
+```text
+Rscript exited with code 3221225477 (0xC0000005 access violation)
+```
+
+The Windows exception codes that indicate a crashed process (`0xC0000005`
+access violation, `0xC0000374` heap corruption, `0xC0000409` stack buffer
+overrun, `0xC00000FD` stack overflow) are matched against the low 32 bits
+of the return code and named in the message; a negative return code, the
+POSIX convention for a terminating signal, carries no hint. The return
+code is also available as the `returncode` attribute of the exception, or
+`None` when the error was not raised from a process exit.
+
+Because the message is what callers record as failure metadata, the
+workflow cache now stores the exit code and output tail for failed R runs
+where it previously stored an empty string for a crashed process.
 
 ## Testing Strategy
 
