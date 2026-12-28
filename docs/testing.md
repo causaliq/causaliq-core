@@ -50,7 +50,7 @@ automatically when R or bnlearn is not installed.
 
 ### Running on GitHub Actions
 
-R integration tests do not run automatically on every commit. They are
+R integration tests run weekly (Mondays 04:00 UTC) and can also be
 triggered manually when needed (e.g. before a release, or after changes
 to the R session layer):
 
@@ -59,8 +59,19 @@ to the R session layer):
 3. Select **R Integration** in the left sidebar.
 4. Click **Run workflow** → **Run workflow**.
 
-The workflow runs on Ubuntu and Windows with Python 3.12. R packages are
-cached between runs to avoid reinstalling bnlearn from scratch each time.
+The workflow runs on Ubuntu, Windows and macOS with Python 3.12 and the
+pinned R 4.5.1 and bnlearn 5.0.2 recorded in `third-party-binaries`.  It
+fetches the artefacts from their pinned releases with
+`tests/integration/setup/fetch_pinned_artefacts.py` (which needs the
+`THIRD_PARTY_BINARIES_TOKEN` secret) and builds bnlearn from the
+escrowed source tarball.
+
+To fetch the same pinned artefacts locally:
+
+```powershell
+$env:GH_TOKEN = "<token>"
+python tests/integration/setup/fetch_pinned_artefacts.py --target r --target bnlearn
+```
 
 ## Environment Tests
 

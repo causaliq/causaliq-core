@@ -187,3 +187,6 @@ Desktop.ini
 
 # Test output temporary files
 **/tmp/
+
+# Pinned third-party artefacts fetched for local test runs
+.artifacts/

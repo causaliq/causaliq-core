@@ -226,6 +226,11 @@ Tests marked `r_integration` call real R. They are:
 The `r_integration` marker pattern will be reused for future external-tool
 integrations (e.g. `java_integration` for Tetrad).
 
+The `r-integration.yml` workflow installs the pinned R 4.5.1 and bnlearn
+5.0.2 recorded in `third-party-binaries` on Ubuntu, Windows and macOS,
+weekly and on demand.  It fetches the artefacts from their pinned
+releases and builds bnlearn from the escrowed source tarball.
+
 To run integration tests locally (requires R and bnlearn):
 
 ```powershell
@@ -247,6 +252,14 @@ Install bnlearn from within R:
 ```r
 install.packages("bnlearn")
 ```
+
+That installs the current CRAN release.  To reproduce published CausalIQ
+results, install the pinned versions instead - R 4.5.1 with bnlearn 5.0.2
+for the variable-ordering experiments.  The artifacts, checksums and
+install steps are recorded in the `third-party-binaries` repository, and
+`causaliq-discovery` carries `tests/integration/setup/fetch-pinned-r.ps1`
+to fetch and install them.  On Windows, building a pinned bnlearn from
+source additionally requires Rtools (`SystemRequirements: USE_C17`).
 
 Verify that R is available:
 
